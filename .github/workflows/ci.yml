@@ -89,3 +89,28 @@ jobs:
           ASAKIM_KEYSTORE_PASSWORD: ${{ secrets.ASAKIM_KEYSTORE_PASSWORD }}
       - uses: actions/upload-artifact@v4
         with: { name: asakim-apk, path: apps/asakim/build/app/outputs/flutter-apk/app-release.apk, retention-days: 30 }
+
+  # The APK itself, on an Android phone without network.
+  device:
+    needs: android
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: asakim-apk, path: apk }
+      - name: Let the emulator use the processor directly
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: python3 tool/device.py apk/app-release.apk shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: device-screens, path: shots, retention-days: 14 }
