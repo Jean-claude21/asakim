@@ -103,10 +103,16 @@ export function build(o: Parts) {
 
   if (o.web) {
     const root = o.web;
+    // A new version must be seen at the next opening, and nothing is sent twice for the same one:
+    // people pay for every megabyte. Files keep their names, so the version is their mark.
     app.use('*', async (c, next) => {
+      if (c.req.header('if-none-match')?.includes(`"${o.version}"`)) {
+        return c.body(null, 304, { etag: `W/"${o.version}"`, 'cache-control': 'no-cache' });
+      }
       await next();
-      // A new version must be seen at the next opening: files keep their names.
-      if (!c.res.headers.has('cache-control')) c.header('cache-control', 'no-cache');
+      if (c.res.status !== 200) return;
+      c.header('cache-control', 'no-cache');
+      c.header('etag', `W/"${o.version}"`);
     });
     app.use('*', serveStatic({ root }));
   }
