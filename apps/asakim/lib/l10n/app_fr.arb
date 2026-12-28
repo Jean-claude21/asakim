@@ -1,0 +1,1199 @@
+{
+  "@@locale": "fr",
+  "about": "À propos",
+  "acceptTerms": "J’accepte les conditions d’utilisation et la politique de confidentialité.",
+  "accountDeleted": "Ton compte est supprimé.",
+  "adapt": "Adapter",
+  "adaptThis": "Adapter {name}",
+  "@adaptThis": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "add": "Ajouter",
+  "addBusiness": "Ajouter une activité",
+  "addField": "Ajouter un champ",
+  "addMaterial": "Ajouter cette matière",
+  "addNote": "Ajouter une note",
+  "addPhoto": "Ajouter une photo",
+  "addStage": "Ajouter une étape",
+  "adminActive": "Actives ces 7 derniers jours",
+  "adminAi": "Demandes à l’IA ce mois",
+  "adminBusinesses": "Activités sauvegardées",
+  "adminMembers": "Membres invités",
+  "adminMoves": "Gestes sauvegardés",
+  "adminNew": "Nouvelles ces 30 derniers jours",
+  "adminPeople": "Personnes",
+  "adminSub": "Des nombres seulement, jamais le contenu des carnets",
+  "administration": "Administration",
+  "advanceNow": "Avance reçue",
+  "advisedPrice": "Prix conseillé : {money}.",
+  "@advisedPrice": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "after": "Après",
+  "agendaEmpty": "Rien à faire. Les commandes, livraisons et rendez-vous datés arrivent ici.",
+  "agreedPrice": "Prix convenu",
+  "aiFailed": "La lecture automatique n’a pas marché. Remplis avec les boutons.",
+  "all": "Tout",
+  "allContacts": "Contacts",
+  "almostOut": "bientôt fini",
+  "alwaysThere": "Toujours là",
+  "amount": "Montant",
+  "andMore": "et {n} de plus",
+  "@andMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "answerBest": "{name} : {money} gagnés",
+  "@answerBest": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerCash": "Tu as {money}",
+  "@answerCash": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerDrawn": "Tu as pris {money} pour toi",
+  "@answerDrawn": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerGain": "Tu as gagné {money}",
+  "@answerGain": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerLost": "Tu as perdu {money}",
+  "@answerLost": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerNone": "Pas encore de gain à comparer.",
+  "answerOwe": "Tu dois {money}",
+  "@answerOwe": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerOwed": "On te doit {money}",
+  "@answerOwed": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerSold": "Tu as vendu pour {money}",
+  "@answerSold": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerSoldQty": "Tu as vendu {qty} pour {money}",
+  "@answerSoldQty": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      },
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "answerSpent": "Tu as dépensé {money}",
+  "@answerSpent": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "answerStock": "Il t’en reste {qty}",
+  "@answerStock": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "answerStockValue": "Ton stock vaut {money}",
+  "@answerStockValue": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "archive": "Archiver",
+  "archiveAsk": "Archiver {name} ?",
+  "@archiveAsk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "archiveBody": "L’activité quitte l’accueil. Rien n’est effacé, et tu peux la remettre depuis « Moi ».",
+  "archiveBusiness": "Archiver cette activité",
+  "archived": "Activité archivée.",
+  "archivedOne": "Archivée",
+  "asOfToday": "aujourd’hui",
+  "back": "Retour",
+  "backup": "Sauvegarder dans un fichier",
+  "backupHint": "Tout ton carnet, à garder où tu veux",
+  "badCode": "Ce code n’est pas bon ou il a expiré.",
+  "badEmail": "Écris une adresse comme nom@exemple.com.",
+  "badInvite": "Ce code n’est pas bon, ou il a déjà servi.",
+  "badLogin": "Adresse ou mot de passe incorrect.",
+  "before": "Avant",
+  "betterThan": "{money} de plus que la période d’avant.",
+  "@betterThan": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "betweenBusinesses": "Entre tes activités",
+  "boughtForIt": "Acheté pour ce travail",
+  "box": "Caisse",
+  "boxHint": "Tontine, tiroir du marché…",
+  "boxUsed": "Cette caisse a servi : elle ne peut pas être supprimée.",
+  "bringBack": "Remettre",
+  "business": "Activité",
+  "businessEmpty": "Rien ce mois-ci. Note une vente ou une dépense, et tu verras ici ce que tu gagnes.",
+  "businessName": "Nom de l’activité",
+  "businessOf": "Activité {i} sur {n}",
+  "@businessOf": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "businessReady": "{n, plural, =1{Ton activité est prête.} other{Tes activités sont prêtes.}}",
+  "@businessReady": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "byBusiness": "Par activité",
+  "call": "Appeler",
+  "cancel": "Annuler",
+  "cancelBody": "Elle passe dans « Terminé ». Tu pourras la rouvrir.",
+  "cancelKeeps": "{money} ont déjà été reçus et restent dans ta caisse. Note un remboursement si tu les rends.",
+  "@cancelKeeps": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "change": "Changer",
+  "changeLater": "Tout peut se changer plus tard, sans rien perdre.",
+  "changeOnSheet": "Se corrige sur la fiche",
+  "changePassword": "Changer le mot de passe",
+  "changed": "C’est corrigé.",
+  "checkThis": "Vérifie avant de noter",
+  "chooseCode": "Choisis un code",
+  "chooseOne": "Choisis au moins une activité",
+  "codeForgot": "Retiens-le bien : personne ne peut te le redonner.",
+  "codeForgotHelp": "Code oublié ? Réinstalle l’application, puis connecte-toi à ton compte.",
+  "codeReceived": "Code reçu",
+  "codesDiffer": "Les deux codes sont différents. Recommence.",
+  "collectedDone": "{money} reçus.",
+  "@collectedDone": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "contactOwes": "Il reste une dette avec cette personne. Règle-la avant de supprimer.",
+  "contactUs": "Nous écrire",
+  "contacts": "Clients et fournisseurs",
+  "contactsCount": "{n, plural, =0{Aucun contact} =1{1 contact} other{{n} contacts}}",
+  "@contactsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "contactsEmpty": "Les personnes que tu notes dans une vente ou un achat arrivent ici.",
+  "continueWith": "{n, plural, =1{Continuer avec 1 activité} other{Continuer avec {n} activités}}",
+  "@continueWith": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "correct": "Corriger",
+  "costHint": "Pour savoir ce que tu gagnes vraiment. Tu peux laisser vide.",
+  "costService": "Ce qu’il te coûte à chaque fois",
+  "costUnit": "Ce qu’un seul te coûte",
+  "countedHint": "Selon ton carnet : {value}",
+  "@countedHint": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "countedItems": "Combien en as-tu compté ?",
+  "countedMoney": "Combien as-tu compté ?",
+  "createAccount": "Créer mon compte",
+  "createAccountSub": "Ton carnet est sauvegardé et te suit si tu changes de téléphone.",
+  "createBusiness": "Créer cette activité",
+  "createSection": "Créer la section",
+  "currency": "Monnaie",
+  "currencyWarning": "Les montants ne sont pas convertis : 500 reste 500 dans la nouvelle monnaie.",
+  "customer": "Client",
+  "day": "Jour",
+  "delete": "Supprimer",
+  "deleteAccount": "Supprimer mon compte",
+  "deleteAccountBody": "Ton compte et ton carnet seront effacés du serveur et de ce téléphone. Les membres que tu as invités perdront l’accès. On ne peut pas revenir en arrière. Fais d’abord une sauvegarde dans un fichier si tu veux garder tes chiffres.",
+  "deleteForever": "Supprimer pour toujours",
+  "deleted": "Supprimé.",
+  "describeHint": "Je vends du jus et je couds des robes",
+  "describeLabel": "Dis ce que tu fais",
+  "describeNotFound": "Je n’ai pas reconnu ton métier. Touche le plus proche, ou « Autre ».",
+  "drawnDone": "{money} pris pour toi.",
+  "@drawnDone": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "dueOn": "À remettre le",
+  "dueWhen": "Payé quand ?",
+  "eachCarries": "Sa part des dépenses",
+  "eachCosts": "Ce qu’il te coûte",
+  "earnEach": "Tu gagnes {money} sur chacun.",
+  "@earnEach": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "earned": "Gagné",
+  "earnedIn": "Gagné en {month}",
+  "@earnedIn": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "edit": "Modifier",
+  "editField": "Modifier le champ",
+  "editStage": "Modifier l’étape",
+  "email": "Adresse e-mail",
+  "emailTaken": "Un compte existe déjà avec cette adresse. Connecte-toi.",
+  "enterCode": "Ton code",
+  "expenses": "Dépenses",
+  "exportThis": "Envoyer vers un tableur",
+  "extraWas": "Tu as trouvé {money} de plus que prévu.",
+  "@extraWas": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "fieldKind": "Quel genre de réponse ?",
+  "fieldName": "Nom du champ",
+  "fieldNameHint": "Tour de taille, pointure, parfum…",
+  "fieldOptions": "Les choix possibles",
+  "fieldOptionsHint": "Petit, Moyen, Grand",
+  "fieldRemoved": "Champ retiré. Ce qui était rempli reste gardé.",
+  "fieldUnit": "Unité (facultatif)",
+  "fieldUnitHint": "cm, kg, litres…",
+  "fields": "Champs",
+  "fieldsAndSteps": "Champs et étapes",
+  "fieldsEmpty": "Aucun champ ajouté. Ajoute ce que tu veux retenir en plus.",
+  "fieldsOnly": "Champs",
+  "fillThis": "Il manque cette réponse.",
+  "finished": "Terminé",
+  "firstItem": "Ton premier article",
+  "firstItemHint": "Facultatif. Tu pourras le faire plus tard.",
+  "firstRented": "Ce que tu loues",
+  "firstSub": "Choisis une ou plusieurs activités.",
+  "firstTitle": "Que fais-tu dans la vie ?",
+  "forMaking": "Pour fabriquer",
+  "forStock": "Pour revendre",
+  "forWhom": "Pour qui",
+  "forgot": "Mot de passe oublié",
+  "forgotSub": "Nous t’envoyons un code par e-mail.",
+  "found": "Trouvé en comptant",
+  "fourFigures": "Quatre chiffres",
+  "freeOut": "{free} disponibles, {out} sortis",
+  "@freeOut": {
+    "placeholders": {
+      "free": {
+        "type": "String"
+      },
+      "out": {
+        "type": "String"
+      }
+    }
+  },
+  "fromTo": "du {from} au {to}",
+  "@fromTo": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "ftChoice": "Choix",
+  "ftContact": "Personne",
+  "ftDate": "Date",
+  "ftLong": "Texte long",
+  "ftMoney": "Montant",
+  "ftNumber": "Nombre",
+  "ftText": "Texte",
+  "ftTime": "Heure",
+  "ftYesNo": "Oui ou non",
+  "gBuy": "J’ai acheté",
+  "gBuyHint": "Marchandise ou matière",
+  "gCollect": "On m’a payé",
+  "gCollectHint": "Une dette ou une avance",
+  "gCountBox": "Compter ma caisse",
+  "gCountBoxHint": "Corriger si l’argent ne tombe pas juste",
+  "gCountItem": "Compter mon stock",
+  "gCountItemHint": "Corriger ce qui reste vraiment",
+  "gDraw": "J’ai pris pour moi",
+  "gDrawHint": "Maison, école, courses",
+  "gExpense": "J’ai dépensé",
+  "gExpenseHint": "Transport, loyer, électricité",
+  "gMake": "J’ai fabriqué",
+  "gMakeHint": "Ajouter au stock ce que tu as préparé",
+  "gOpenDebt": "Une ancienne dette",
+  "gOpenDebtHint": "D’avant ce carnet",
+  "gOrder": "Une commande",
+  "gPay": "J’ai remboursé",
+  "gPayHint": "Un fournisseur, une dette",
+  "gPut": "J’ai mis de l’argent",
+  "gPutHint": "De ma poche vers mes activités",
+  "gSell": "J’ai vendu",
+  "gSellHint": "Un article, un service, une commande",
+  "gTransfer": "J’ai déplacé de l’argent",
+  "gTransferHint": "D’une caisse ou d’une activité à une autre",
+  "gesture": "Geste",
+  "gestureOf": "Geste {i} sur {n}",
+  "@gestureOf": {
+    "placeholders": {
+      "i": {
+        "type": "int"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "givesQty": "Donne combien de pièces ?",
+  "gone": "Introuvable",
+  "goneBody": "Cet élément a été supprimé.",
+  "haveAccount": "J’ai déjà un compte",
+  "haveCode": "J’ai reçu un code d’invitation",
+  "heOwesYou": "Te doit",
+  "hello": "Bonjour",
+  "helloName": "Bonjour {name}",
+  "@helloName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "helps": "Pour aider quelle activité ?",
+  "hidden": "Masqué",
+  "hide": "Masquer",
+  "hidePassword": "Masquer le mot de passe",
+  "history": "Historique",
+  "howManyNow": "Combien en as-tu maintenant ?",
+  "howManyStart": "Combien en avais-tu au départ ?",
+  "howManyStartHint": "Pour corriger ce qui reste, utilise plutôt « Compter mon stock ».",
+  "howMuch": "Combien ?",
+  "howYouWork": "Comment travailles-tu ?",
+  "iBelow": "{name} se vend à perte",
+  "@iBelow": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "iBelowBody": "Tu le vends {price} et il te coûte {cost}.",
+  "@iBelowBody": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "cost": {
+        "type": "String"
+      }
+    }
+  },
+  "iBest": "{name} est ce qui rapporte le plus",
+  "@iBest": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "iBestBody": "{money} gagnés ce mois.",
+  "@iBestBody": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "iDraws": "Tu prends plus que tu ne gagnes",
+  "iDrawsBody": "Ce mois : {drawn} pris pour toi, {gain} gagnés.",
+  "@iDrawsBody": {
+    "placeholders": {
+      "drawn": {
+        "type": "String"
+      },
+      "gain": {
+        "type": "String"
+      }
+    }
+  },
+  "iLosing": "{name} perd de l’argent",
+  "@iLosing": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "iLosingBody": "{money} perdus ce mois.",
+  "@iLosingBody": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "iLow": "{name} : il en reste {qty}",
+  "@iLow": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "iOverdue": "{name} te doit {money}",
+  "@iOverdue": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "iOweThem": "Je leur dois",
+  "iNoCost": "Combien te coûte {item} ?",
+  "@iNoCost": {"placeholders": {"item": {"type": "String"}}},
+  "iNoCostBody": "Sans ce chiffre, ton gain paraît plus grand qu’il ne l’est.",
+  "outOnly": "{out} sortis",
+  "@outOnly": {"placeholders": {"out": {"type": "String"}}},
+  "icon": "Icône",
+  "inAll": "{money} en tout",
+  "@inAll": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "inProgress": "En cours",
+  "inviteHow": "La personne installe Asakim, crée son compte, puis entre ce code dans « Équipe ». Il sert une fois et expire dans 7 jours.",
+  "inviteMessage": "Rejoins-moi sur Asakim. Ouvre {url}, crée ton compte, puis va dans Moi, Équipe et entre ce code : {code}",
+  "@inviteMessage": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "inviteSomeone": "Inviter quelqu’un",
+  "isSupplier": "C’est un fournisseur",
+  "itCost": "Ce que ça t’a coûté",
+  "itemDeleted": "Article supprimé. Tes anciens gestes restent justes.",
+  "itemName": "Nom de l’article",
+  "itemNature": "C’est quoi ?",
+  "items": "Articles",
+  "itemsEmpty": "Ajoute ce que tu vends pour noter une vente en deux touches.",
+  "itsName": "Son nom",
+  "itsOrder": "C’est une commande",
+  "itsOrderHint": "À faire et à remettre plus tard",
+  "join": "Rejoindre",
+  "joined": "C’est fait. Tu peux noter dans l’activité partagée.",
+  "journalEmpty": "Ce que tu notes apparaît ici, jour par jour.",
+  "keepSafe": "Ton carnet est seulement sur ce téléphone",
+  "keepSafeBody": "Avec un compte, tu le retrouves si tu perds ou changes ton téléphone.",
+  "kind": "Type",
+  "language": "Langue",
+  "lastWritten": "Derniers gestes",
+  "late": "En retard",
+  "lateSince": "en retard depuis : {day}",
+  "@lateSince": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "leftAmount": "Il reste {money} à recevoir ou à payer.",
+  "@leftAmount": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "leftNow": "Il en reste",
+  "leftQty": "reste {qty}",
+  "@leftQty": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "leftShort": "reste {money}",
+  "@leftShort": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "leftToPay": "Reste à payer",
+  "leftToReceive": "Reste à recevoir : {money}",
+  "@leftToReceive": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "legalNotice": "Mentions légales",
+  "less": "Moins",
+  "lessDetails": "Moins de détails",
+  "lessGestures": "Moins de gestes",
+  "linked": "Lié à ce travail",
+  "loading": "Chargement…",
+  "lockCode": "Code de verrouillage",
+  "lockHint": "Demandé à l’ouverture",
+  "logFor": "Noter pour {name}",
+  "@logFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "logHint": "J’ai vendu 3 bissap à Yawa",
+  "logLost": "Je n’ai pas compris. Essaie « J’ai vendu 3 bissap 1500 », ou touche un geste.",
+  "logSay": "Dis ce que tu viens de faire",
+  "logTitle": "Que viens-tu de faire ?",
+  "losesMoney": "Perd de l’argent",
+  "lost": "Perdu en comptant",
+  "madeCost": "Ce que tu as payé pour ça (facultatif)",
+  "madeCostHint": "Seulement si tu ne l’as pas déjà noté en achat.",
+  "makeCode": "Créer le code",
+  "manage": "Gérer",
+  "material": "Matière",
+  "materialCost": "Coût prévu de la matière",
+  "materialUnitCost": "Prix d’une unité",
+  "micFailed": "Le micro n’a pas marché. Écris ta phrase.",
+  "micRefused": "Autorise le micro dans les réglages du téléphone pour parler.",
+  "missingWas": "Il manquait {money}.",
+  "@missingWas": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "money": "Argent",
+  "moneyIn": "Entrées",
+  "moneyOf": "Argent de quelle activité ? (facultatif)",
+  "moneyOfHint": "Choisis si une activité aide une autre : Asakim retient qui doit à qui.",
+  "moneyOut": "Sorties",
+  "moneyYouHave": "Ton argent",
+  "month": "Mois",
+  "more": "Plus",
+  "moreDetails": "Plus de détails",
+  "moreGestures": "Autres gestes",
+  "moveUp": "Monter",
+  "name": "Nom",
+  "nameAndIcon": "Nom et icône",
+  "nameFieldsSteps": "Nom, champs et étapes",
+  "nameMany": "Plusieurs",
+  "nameMissing": "Écris un nom.",
+  "nameOne": "Un seul",
+  "natureMaterial": "Une matière",
+  "natureProduct": "Un article",
+  "natureService": "Un service",
+  "needAmount": "Écris le montant.",
+  "needBusiness": "Choisis une activité.",
+  "needItem": "Choisis un article.",
+  "needOptions": "Écris au moins deux choix, séparés par une virgule.",
+  "needOtherBox": "Choisis une autre caisse, ou l’activité à aider.",
+  "needPassword": "Écris ton mot de passe.",
+  "needTerms": "Coche cette case pour créer ton compte.",
+  "needTitle": "Dis en quelques mots ce que c’est.",
+  "needWho": "Écris le nom de la personne.",
+  "neverUnder": "Ne descends pas sous",
+  "newBox": "Nouvelle caisse",
+  "newBusinessSub": "Tes contacts et tes caisses servent aussi pour elle.",
+  "newBusinessTitle": "Quelle nouvelle activité ?",
+  "newContact": "Nouveau contact",
+  "newItem": "Nouvel article",
+  "newMaterial": "Nouvelle matière",
+  "newMaterialHint": "Sucre, karité, tissu…",
+  "newPassword": "Nouveau mot de passe",
+  "newSection": "Nouvelle section",
+  "next": "Continuer",
+  "nextBusiness": "Ensuite : {name}",
+  "@nextBusiness": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "nextWork": "Prochain travail",
+  "noAccount": "Créer un compte",
+  "noDate": "Sans date",
+  "nobodyOwes": "Personne ne te doit d’argent.",
+  "notNow": "Pas maintenant",
+  "notSignedIn": "Pas de compte",
+  "note": "Note",
+  "noteHint": "Ce que tu veux retenir",
+  "noteLabel": "Note",
+  "notesPhotos": "Notes et photos",
+  "nothingBetween": "Rien à régler entre vous.",
+  "nothingFound": "Rien trouvé.",
+  "nothingHere": "Rien ici.",
+  "nothingReceived": "Rien reçu pour l’instant",
+  "nothingToLink": "Rien à lier pour l’instant.",
+  "nothingYet": "Rien noté",
+  "offerTitle": "Ajouter « {module} » à {name} ?",
+  "@offerTitle": {
+    "placeholders": {
+      "module": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "offline": "Pas de réseau. Réessaie quand il revient.",
+  "oldDebt": "Noter une ancienne dette",
+  "oldDebtHint": "Quelqu’un te devait, ou tu devais, avant ce carnet",
+  "onCredit": "À crédit",
+  "openAsakim": "Ouvrir mon carnet",
+  "openingHint": "Ce qu’il y avait dedans au premier jour.",
+  "openingMoney": "Argent au départ",
+  "orTouch": "Ou touche ce que tu fais",
+  "orderWritten": "Commande notée.",
+  "otherItem": "Autre",
+  "outNow": "Sortis en location",
+  "ownedBy": "Chez {name}",
+  "@ownedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "owedToYou": "On te doit",
+  "owesShort": "te doit",
+  "owesTo": "{from} doit à {to}",
+  "@owesTo": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "owesYou": "Te doit {money}.",
+  "@owesYou": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "paid": "Payé",
+  "paidHow": "Payé ?",
+  "paidNow": "Payé tout de suite",
+  "paidPart": "En partie",
+  "partner": "Associé",
+  "partnerCan": "Voit tout dans ces activités : ventes, coûts, dépenses et gains.",
+  "password": "Mot de passe",
+  "passwordAgain": "Le même, encore une fois",
+  "passwordHint": "8 caractères au moins.",
+  "passwordsDiffer": "Les deux mots de passe sont différents.",
+  "payLater": "À payer plus tard",
+  "person": "Personne",
+  "personName": "Son nom",
+  "phone": "Téléphone",
+  "phoneHint": "Avec l’indicatif du pays, pour WhatsApp : +228…",
+  "photo": "Photo",
+  "pickDay": "Autre jour",
+  "pickPhoto": "Choisir une photo",
+  "pickTime": "Choisir l’heure",
+  "pin": "Garder à l’accueil",
+  "pinHint": "Pour le vendre en deux touches",
+  "planDelivery": "Prévoir la livraison",
+  "price": "Prix",
+  "priceNeeded": "Le prix qu’il te faut",
+  "privacy": "Confidentialité",
+  "promised": "promis pour : {day}",
+  "@promised": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "receiptLost": "Je n’ai pas pu lire ce reçu. Reprends la photo de plus près, ou remplis avec les boutons.",
+  "receiptOffline": "Il faut du réseau pour lire un reçu.",
+  "receiptPhoto": "Photographier un reçu",
+  "receiptPick": "Choisir une image",
+  "receive": "Recevoir un paiement",
+  "receiveLeft": "Recevoir {money}",
+  "@receiveLeft": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "received": "Déjà reçu",
+  "receivedAmount": "Noter {money} reçus",
+  "@receivedAmount": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "recipe": "Recette",
+  "recipeEmpty": "Dis ce qu’il faut pour le fabriquer : la matière sort du stock toute seule.",
+  "recipeOf": "Recette de {name}",
+  "@recipeOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeUses": "Il faut",
+  "remind": "Rappeler",
+  "remindMessage": "Bonjour {name}, petit rappel pour les {money} à régler. Merci !",
+  "@remindMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "remindWhatsApp": "Rappeler sur WhatsApp",
+  "remove": "Retirer",
+  "removeAsk": "Retirer {name} ?",
+  "@removeAsk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "removeBody": "Son accès s’arrête tout de suite. Ce qui a été noté reste dans ton carnet.",
+  "removeField": "Retirer ce champ",
+  "removePhoto": "Retirer la photo",
+  "reopen": "Rouvrir",
+  "reopened": "C’est rouvert.",
+  "repeatCode": "Répète le code",
+  "report": "Bilan",
+  "reportEmpty": "Rien noté sur cette période.",
+  "resetSub": "Si un compte existe pour {email}, un code vient de partir.",
+  "@resetSub": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "restore": "Rouvrir une sauvegarde",
+  "restoreAsk": "Rouvrir cette sauvegarde ?",
+  "restoreBody": "Ce qu’elle contient s’ajoute à ton carnet et remplace les mêmes éléments.",
+  "restoreFailed": "Ce fichier n’est pas une sauvegarde d’Asakim.",
+  "restoreHint": "Depuis un fichier gardé avant",
+  "restored": "{n} éléments remis dans ton carnet.",
+  "@restored": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "save": "Enregistrer",
+  "saveAmount": "Enregistrer {money}",
+  "@saveAmount": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "saveChanges": "Enregistrer",
+  "saving": "Sauvegarde",
+  "savings": "Épargne",
+  "search": "Chercher",
+  "searchHint": "Un article, une personne, un montant",
+  "searchPerson": "Un nom ou un numéro",
+  "sectionBills": "On te paie pour ça ?",
+  "sectionBillsHint": "Ajoute un prix, une avance et le reste à payer",
+  "sectionEmpty": "Rien encore. Ajoute le premier.",
+  "sectionName": "Nom de la section",
+  "sectionNameHint": "Formations, chantiers, abonnements…",
+  "sections": "Sections",
+  "sectionsHint": "Éteindre une section la cache. Rien n’est effacé.",
+  "seeAll": "Tout voir",
+  "seeAllCount": "Voir les {n}",
+  "@seeAllCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "seeItem": "Voir l’article",
+  "seeMore": "Voir plus",
+  "seePerson": "Voir la personne",
+  "seePrice": "Voir le prix",
+  "seeWhy": "Voir pourquoi",
+  "sellPrice": "Prix de vente",
+  "seller": "Vendeur",
+  "sellerCan": "Note les ventes et fait avancer les commandes. Ne voit ni coûts, ni dépenses, ni gains.",
+  "sellingUnder": "Tu le vends {money} trop bas.",
+  "@sellingUnder": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "sendAgain": "Renvoyer un code",
+  "sendCode": "Envoyer le code",
+  "serverFailed": "Le service ne répond pas bien. Ton carnet reste intact sur ce téléphone.",
+  "services": "Services",
+  "settings": "Réglages",
+  "shareCode": "Envoyer le code",
+  "shareExpense": "Partager entre plusieurs activités",
+  "shareExpenseHint": "Un loyer ou un transport commun",
+  "sharedBetween": "Entre lesquelles ?",
+  "sharedWithYou": "Partagé avec toi",
+  "sheetMessage": "Bonjour {name}, des nouvelles de « {title} » : {stage}.",
+  "@sheetMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      },
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "shortPassword": "8 caractères au moins.",
+  "show": "Remettre",
+  "showPassword": "Afficher le mot de passe",
+  "signIn": "Me connecter",
+  "signInSub": "Retrouve ton carnet.",
+  "signOut": "Me déconnecter",
+  "signOutAsk": "Te déconnecter ?",
+  "signOutBody": "Le carnet quitte ce téléphone. Il reste sauvegardé dans ton compte.",
+  "signOutUnsent": "Attention : tes derniers gestes ne sont pas encore sauvegardés. Ils seront perdus.",
+  "sinceDays": "{n, plural, =0{depuis aujourd’hui} =1{depuis 1 jour} other{depuis {n} jours}}",
+  "@sinceDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sinceStart": "depuis le début",
+  "skip": "Passer",
+  "sold": "Vendu",
+  "soldDone": "{money} vendus.",
+  "@soldDone": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "soldFor": "{money} vendus",
+  "@soldFor": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "soldQty": "{qty} vendus",
+  "@soldQty": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "someone": "Quelqu’un",
+  "spentDone": "{money} notés.",
+  "@spentDone": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "stageCancel": "Fin sans vente",
+  "stageEnd": "Fin du travail",
+  "stageName": "Nom de l’étape",
+  "stageNameHint": "Essayage, séchage…",
+  "stageUsed": "Un travail en cours est à cette étape.",
+  "stages": "Étapes",
+  "startLater": "Tu peux passer : ces montants se corrigent dans « Ton argent ».",
+  "startSub": "Pour que tes chiffres soient justes dès le premier jour.",
+  "startTitle": "Où en es-tu aujourd’hui ?",
+  "stillOwed": "On te doit encore {money}.",
+  "@stillOwed": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "stopTalking": "Arrêter et lire",
+  "supplier": "Fournisseur",
+  "supplierName": "Nom du fournisseur",
+  "syncBusy": "Sauvegarde en cours",
+  "syncOff": "Pas encore sauvegardé ailleurs",
+  "syncOffline": "Sans réseau : tout sera sauvegardé à son retour",
+  "syncSaved": "Tout est sauvegardé",
+  "syncWaiting": "Bientôt sauvegardé",
+  "tabDebts": "Dettes",
+  "tabHome": "Accueil",
+  "tabJournal": "Journal",
+  "tabLog": "Noter",
+  "tabMe": "Moi",
+  "takePhoto": "Prendre une photo",
+  "takenForMe": "Tu as pris {money} pour toi.",
+  "@takenForMe": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "talk": "Parler",
+  "team": "Équipe",
+  "teamEmpty": "Personne pour l’instant. Invite quelqu’un sur une seule activité ou sur plusieurs.",
+  "teamHint": "Qui note dans quelle activité",
+  "teamNeedsAccount": "Pour travailler à plusieurs, chacun a son compte.",
+  "terms": "Conditions d’utilisation",
+  "theyOweMe": "On me doit",
+  "toKnow": "Bon à savoir",
+  "toWhomOwe": "À qui dois-tu ?",
+  "today": "Aujourd’hui",
+  "todo": "À faire",
+  "tomorrow": "Demain",
+  "tooMany": "Trop d’essais. Attends quelques minutes.",
+  "total": "Montant total",
+  "totalPaid": "Prix total",
+  "tryAgain": "Réessayer",
+  "underDetails": "Sous « Plus de détails »",
+  "understand": "Comprendre ma phrase",
+  "undo": "Annuler",
+  "unit": "Unité",
+  "unitHint": "kg, bouteille, paire…",
+  "unpaidShort": "dont {money} à payer",
+  "@unpaidShort": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceEmpty": "Je n’ai rien entendu. Réessaie plus près du micro.",
+  "voiceOffline": "Il faut du réseau pour la voix. Écris ta phrase ou touche un geste.",
+  "waitSeconds": "Trop d’essais. Attends {n} secondes.",
+  "@waitSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "waiting": "En attente",
+  "warnCash": "Il n’y a que {money} dans cette caisse. Tu peux noter quand même.",
+  "@warnCash": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "warnStock": "Tu en vends plus qu’il n’en reste. Tu peux noter quand même.",
+  "warnUnder": "Prévenir quand il en reste",
+  "week": "Semaine",
+  "welcomeIn": "C’est bon, ton carnet est sauvegardé.",
+  "what": "Quoi",
+  "whatBought": "Qu’as-tu acheté ?",
+  "whatBoughtHint": "Sucre, tissu, bouteilles…",
+  "whatBringsMost": "Ce qui rapporte le plus",
+  "whatExpense": "Pour quoi ?",
+  "whatFor": "Pour faire quoi ?",
+  "whatForMe": "Pour quoi ?",
+  "whatItCost": "Ce que ça t’a coûté",
+  "whatMade": "Qu’as-tu fabriqué ?",
+  "whatRole": "Que pourra faire cette personne ?",
+  "whatSold": "Qu’as-tu vendu ?",
+  "whatsAppFailed": "WhatsApp ne s’est pas ouvert.",
+  "when": "Quand",
+  "whereFrom": "Avec quel argent ?",
+  "whereGoes": "Où va l’argent ?",
+  "whereItWent": "Où sont parties les dépenses",
+  "whichBox": "Quelle caisse ?",
+  "whichBusiness": "Pour quelle activité ?",
+  "whichBusinesses": "Dans quelles activités ?",
+  "whichItem": "Quel article ?",
+  "whoIsIt": "Qui ?",
+  "whoOwes": "Qui te doit ?",
+  "whoOwesWhom": "Dans quel sens ?",
+  "whoPaid": "Qui as-tu payé ?",
+  "whoPays": "Qui t’a payé ?",
+  "worseThan": "{money} de moins que la période d’avant.",
+  "@worseThan": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "write": "Noter",
+  "writeAmount": "Noter {money}",
+  "@writeAmount": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "writeWhatsApp": "Écrire sur WhatsApp",
+  "written": "C’est noté.",
+  "writtenBy": "Noté par",
+  "wrongCode": "Ce n’est pas le bon code.",
+  "yes": "Oui",
+  "yesAdd": "Oui, ajouter",
+  "yesterday": "Hier",
+  "youEarn": "Tu gagnes",
+  "youLose": "Tu perds",
+  "youOwe": "Tu lui dois {money}.",
+  "@youOwe": {
+    "placeholders": {
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "youOweHim": "Tu lui dois",
+  "youOweNobody": "Tu ne dois d’argent à personne.",
+  "youOweOthers": "Tu dois",
+  "yourBusinesses": "Tes activités",
+  "yourData": "Tes données",
+  "yourName": "Ton prénom",
+  "yourSection": "Ta section",
+  "moneyInside": "Argent : {box}",
+  "@moneyInside": {
+    "placeholders": {
+      "box": {
+        "type": "String"
+      }
+    }
+  }
+}

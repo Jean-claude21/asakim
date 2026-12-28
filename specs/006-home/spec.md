@@ -13,7 +13,7 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Les chiffres de l’écran sont ceux du moteur | à faire |
-| C2 | Aucun débordement à 360 px ni en texte agrandi | à faire |
-| C3 | Une activité qui perd se voit et s’explique | à faire |
-| C4 | Le rappel ouvre WhatsApp avec le message, rien ne part seul | à faire |
+| C1 | Les chiffres de l’écran sont ceux du moteur | `afi_test` compare écran et moteur |
+| C2 | Aucun débordement à 360 px ni en texte agrandi | `people_test` à 360 px et texte × 1,6 |
+| C3 | Une activité qui perd se voit et s’explique | `people_test`, Kossi : « Tu perds » |
+| C4 | Le rappel ouvre WhatsApp avec le message, rien ne part seul | `daily_test` : WhatsApp s’ouvre au toucher seulement |

@@ -11,7 +11,7 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Ajouter un champ depuis la fiche | à faire |
-| C2 | Masquer puis remettre un module rend ses données | à faire |
-| C3 | Renommer ne change aucun calcul | à faire |
-| C4 | Une section inventée a sa liste, ses champs et ses étapes | à faire |
+| C1 | Ajouter un champ depuis la fiche | `people_test`, Sena : « Nombre de convives » |
+| C2 | Masquer puis remettre un module rend ses données | `daily_test` : masquer puis remettre |
+| C3 | Renommer ne change aucun calcul | `words_test` : noms changés, mêmes clés |
+| C4 | Une section inventée a sa liste, ses champs et ses étapes | `people_test`, Sena : « Formations » |

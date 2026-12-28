@@ -1,0 +1,26 @@
+name: asakim_ui
+publish_to: none
+version: 0.1.0
+resolution: workspace
+environment:
+  sdk: ^3.13.0
+dependencies:
+  flutter:
+    sdk: flutter
+  asakim_engine: ^0.1.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: fonts/Manrope.ttf
+    # The cedi and naira signs, drawn from Manrope by tool/signs.py.
+    - family: Signs
+      fonts:
+        - asset: fonts/Signs-Medium.ttf
+          weight: 500
+        - asset: fonts/Signs-Bold.ttf
+          weight: 700

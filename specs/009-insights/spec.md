@@ -13,6 +13,6 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Le bilan explique un gain ligne par ligne | à faire |
-| C2 | Une proposition n’arrive que si elle sert, et se refuse une fois pour toutes | à faire |
-| C3 | La sauvegarde rouverte rend le même carnet | à faire |
+| C1 | Le bilan explique un gain ligne par ligne | `people_test`, Kossi : bilan ligne par ligne |
+| C2 | Une proposition n’arrive que si elle sert, et se refuse une fois pour toutes | `daily_test` : proposée, refusée, jamais redemandée |
+| C3 | La sauvegarde rouverte rend le même carnet | `account_test` et `notebook_test` |

@@ -13,7 +13,7 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | La CI est verte sur une PR | à faire |
-| C2 | Aucun nom de métier dans le code (contrôle automatique) | à faire |
-| C3 | Aucun fichier au-delà de 500 lignes | à faire |
-| C4 | Contraste du texte au moins 4,5:1 pour chaque couple de couleurs | à faire |
+| C1 | La CI est verte sur une PR | PR 1, tâches `app`, `server`, `android` |
+| C2 | Aucun nom de métier dans le code (contrôle automatique) | `tool/check.dart` en CI |
+| C3 | Aucun fichier au-delà de 500 lignes | `tool/check.dart` en CI |
+| C4 | Contraste du texte au moins 4,5:1 pour chaque couple de couleurs | `asakim_ui/test` : chaque couple de couleurs |

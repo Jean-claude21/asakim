@@ -1,0 +1,2118 @@
+{
+ "currencies": [
+  {
+   "code": "XOF",
+   "symbol": "F",
+   "decimals": 0
+  },
+  {
+   "code": "XAF",
+   "symbol": "F",
+   "decimals": 0
+  },
+  {
+   "code": "GHS",
+   "symbol": "GH₵",
+   "decimals": 2
+  },
+  {
+   "code": "NGN",
+   "symbol": "₦",
+   "decimals": 2
+  },
+  {
+   "code": "GNF",
+   "symbol": "FG",
+   "decimals": 0
+  },
+  {
+   "code": "CDF",
+   "symbol": "FC",
+   "decimals": 2
+  },
+  {
+   "code": "KES",
+   "symbol": "KSh",
+   "decimals": 2
+  },
+  {
+   "code": "MAD",
+   "symbol": "DH",
+   "decimals": 2
+  },
+  {
+   "code": "EUR",
+   "symbol": "€",
+   "decimals": 2
+  },
+  {
+   "code": "USD",
+   "symbol": "$",
+   "decimals": 2
+  }
+ ],
+ "boxes": [
+  {
+   "key": "cash",
+   "icon": "cash",
+   "label": {
+    "fr": "Espèces",
+    "en": "Cash"
+   },
+   "words": [
+    "espece",
+    "cash",
+    "liquide"
+   ]
+  },
+  {
+   "key": "mobile",
+   "icon": "mobile",
+   "label": {
+    "fr": "Mobile Money",
+    "en": "Mobile Money"
+   },
+   "words": [
+    "momo",
+    "mobile",
+    "flooz",
+    "tmoney",
+    "wave",
+    "orange",
+    "mpesa"
+   ]
+  },
+  {
+   "key": "bank",
+   "icon": "bank",
+   "label": {
+    "fr": "Banque",
+    "en": "Bank"
+   },
+   "words": [
+    "banque",
+    "bank",
+    "virement",
+    "compte"
+   ],
+   "later": true
+  }
+ ],
+ "expenses": [
+  {
+   "key": "transport",
+   "icon": "transport",
+   "label": {
+    "fr": "Transport",
+    "en": "Transport"
+   },
+   "words": [
+    "transport",
+    "taxi",
+    "moto",
+    "zem",
+    "carburant",
+    "essence",
+    "fuel",
+    "livraison"
+   ]
+  },
+  {
+   "key": "rent",
+   "icon": "home",
+   "label": {
+    "fr": "Loyer, place",
+    "en": "Rent, stand"
+   },
+   "words": [
+    "loyer",
+    "place",
+    "local",
+    "rent",
+    "stand"
+   ]
+  },
+  {
+   "key": "power",
+   "icon": "power",
+   "label": {
+    "fr": "Eau, électricité",
+    "en": "Water, power"
+   },
+   "words": [
+    "electricite",
+    "courant",
+    "eau",
+    "power",
+    "electricity",
+    "water",
+    "gaz",
+    "gas"
+   ]
+  },
+  {
+   "key": "wages",
+   "icon": "people",
+   "label": {
+    "fr": "Aide, salaire",
+    "en": "Help, wages"
+   },
+   "words": [
+    "salaire",
+    "aide",
+    "apprenti",
+    "employe",
+    "wage",
+    "salary",
+    "helper"
+   ]
+  },
+  {
+   "key": "repair",
+   "icon": "repair",
+   "label": {
+    "fr": "Réparation, outils",
+    "en": "Repair, tools"
+   },
+   "words": [
+    "reparation",
+    "outil",
+    "lame",
+    "machine",
+    "repair",
+    "tool"
+   ]
+  },
+  {
+   "key": "packaging",
+   "icon": "box",
+   "label": {
+    "fr": "Emballage",
+    "en": "Packaging"
+   },
+   "words": [
+    "emballage",
+    "sachet",
+    "bouteille",
+    "carton",
+    "packaging",
+    "bag"
+   ]
+  },
+  {
+   "key": "phone",
+   "icon": "phone",
+   "label": {
+    "fr": "Téléphone, internet",
+    "en": "Phone, internet"
+   },
+   "words": [
+    "credit telephone",
+    "internet",
+    "forfait",
+    "data",
+    "airtime"
+   ]
+  },
+  {
+   "key": "taxes",
+   "icon": "receipt",
+   "label": {
+    "fr": "Taxes",
+    "en": "Taxes"
+   },
+   "words": [
+    "taxe",
+    "impot",
+    "patente",
+    "tax"
+   ]
+  },
+  {
+   "key": "other",
+   "icon": "more",
+   "label": {
+    "fr": "Autre",
+    "en": "Other"
+   },
+   "words": []
+  }
+ ],
+ "draws": [
+  {
+   "key": "home",
+   "icon": "home",
+   "label": {
+    "fr": "Maison",
+    "en": "Home"
+   },
+   "words": [
+    "maison",
+    "loyer",
+    "home",
+    "house"
+   ]
+  },
+  {
+   "key": "food",
+   "icon": "basket",
+   "label": {
+    "fr": "Courses",
+    "en": "Food"
+   },
+   "words": [
+    "course",
+    "manger",
+    "nourriture",
+    "food",
+    "groceries"
+   ]
+  },
+  {
+   "key": "school",
+   "icon": "school",
+   "label": {
+    "fr": "École",
+    "en": "School"
+   },
+   "words": [
+    "ecole",
+    "scolarite",
+    "ecolage",
+    "school"
+   ]
+  },
+  {
+   "key": "health",
+   "icon": "health",
+   "label": {
+    "fr": "Santé",
+    "en": "Health"
+   },
+   "words": [
+    "sante",
+    "hopital",
+    "medicament",
+    "health",
+    "hospital",
+    "medicine"
+   ]
+  },
+  {
+   "key": "family",
+   "icon": "people",
+   "label": {
+    "fr": "Famille",
+    "en": "Family"
+   },
+   "words": [
+    "famille",
+    "mere",
+    "frere",
+    "family"
+   ]
+  },
+  {
+   "key": "savings",
+   "icon": "savings",
+   "label": {
+    "fr": "Épargne, tontine",
+    "en": "Savings"
+   },
+   "words": [
+    "epargne",
+    "tontine",
+    "saving"
+   ]
+  },
+  {
+   "key": "personal",
+   "icon": "more",
+   "label": {
+    "fr": "Autre",
+    "en": "Other"
+   },
+   "words": []
+  }
+ ],
+ "modules": [
+  {
+   "key": "money",
+   "core": true,
+   "icon": "sell",
+   "label": {
+    "fr": "Ventes et dépenses",
+    "en": "Sales and expenses"
+   }
+  },
+  {
+   "key": "contacts",
+   "core": true,
+   "icon": "people",
+   "label": {
+    "fr": "Clients et fournisseurs",
+    "en": "Customers and suppliers"
+   }
+  },
+  {
+   "key": "making",
+   "icon": "make",
+   "label": {
+    "fr": "Fabrication",
+    "en": "Making"
+   },
+   "question": {
+    "fr": "Tu fabriques ce que tu vends ?",
+    "en": "Do you make what you sell?"
+   },
+   "hint": {
+    "fr": "Coût de chaque pièce, recettes",
+    "en": "Cost of each piece, recipes"
+   },
+   "words": [
+    "fabri",
+    "prepar",
+    "cuisin",
+    "make",
+    "cook",
+    "produi"
+   ]
+  },
+  {
+   "key": "stock",
+   "icon": "box",
+   "label": {
+    "fr": "Stock",
+    "en": "Stock"
+   },
+   "question": {
+    "fr": "Tu gardes de la marchandise ?",
+    "en": "Do you keep goods in stock?"
+   },
+   "hint": {
+    "fr": "Ce qui reste, alerte avant la fin",
+    "en": "What is left, a warning before it runs out"
+   },
+   "words": [
+    "stock",
+    "marchandise",
+    "reven",
+    "resell",
+    "goods"
+   ]
+  },
+  {
+   "key": "orders",
+   "sheet": "order",
+   "icon": "order",
+   "label": {
+    "fr": "Commandes",
+    "en": "Orders"
+   },
+   "question": {
+    "fr": "On te commande à l’avance ?",
+    "en": "Do people order in advance?"
+   },
+   "hint": {
+    "fr": "Avance, étapes, reste à payer",
+    "en": "Advance, stages, what is left to pay"
+   },
+   "words": [
+    "commande",
+    "order"
+   ]
+  },
+  {
+   "key": "deliveries",
+   "sheet": "delivery",
+   "icon": "delivery",
+   "label": {
+    "fr": "Livraisons",
+    "en": "Deliveries"
+   },
+   "question": {
+    "fr": "Tu livres ?",
+    "en": "Do you deliver?"
+   },
+   "hint": {
+    "fr": "À qui, où, quand",
+    "en": "To whom, where, when"
+   },
+   "words": [
+    "livr",
+    "deliver"
+   ]
+  },
+  {
+   "key": "rentals",
+   "sheet": "rental",
+   "icon": "rental",
+   "label": {
+    "fr": "Locations",
+    "en": "Rentals"
+   },
+   "question": {
+    "fr": "Tu loues du matériel ?",
+    "en": "Do you rent things out?"
+   },
+   "hint": {
+    "fr": "Ce qui est sorti, la caution, le retour",
+    "en": "What is out, the deposit, the return"
+   },
+   "words": [
+    "loue",
+    "location",
+    "rent"
+   ]
+  },
+  {
+   "key": "visits",
+   "sheet": "visit",
+   "icon": "visit",
+   "label": {
+    "fr": "Rendez-vous",
+    "en": "Appointments"
+   },
+   "question": {
+    "fr": "Tes clients prennent rendez-vous ?",
+    "en": "Do customers book a time?"
+   },
+   "hint": {
+    "fr": "Qui passe, à quelle heure",
+    "en": "Who comes, at what time"
+   },
+   "words": [
+    "rendez",
+    "appointment",
+    "booking"
+   ]
+  },
+  {
+   "key": "tasks",
+   "sheet": "task",
+   "icon": "task",
+   "label": {
+    "fr": "Tâches",
+    "en": "Tasks"
+   },
+   "question": {
+    "fr": "Tu veux une liste de choses à faire ?",
+    "en": "Do you want a to-do list?"
+   },
+   "hint": {
+    "fr": "Quoi faire, pour quand, par qui",
+    "en": "What to do, by when, by whom"
+   },
+   "words": [
+    "tache",
+    "task"
+   ]
+  },
+  {
+   "key": "places",
+   "sheet": "place",
+   "icon": "place",
+   "label": {
+    "fr": "Lieux",
+    "en": "Places"
+   },
+   "question": {
+    "fr": "Tu travailles à plusieurs endroits ?",
+    "en": "Do you work in several places?"
+   },
+   "hint": {
+    "fr": "Marché, atelier, dépôt",
+    "en": "Market, workshop, store room"
+   },
+   "words": [
+    "endroit",
+    "lieux",
+    "places",
+    "marches"
+   ]
+  },
+  {
+   "key": "members",
+   "icon": "members",
+   "label": {
+    "fr": "Équipe",
+    "en": "Team"
+   },
+   "question": {
+    "fr": "Quelqu’un travaille avec toi ?",
+    "en": "Does someone work with you?"
+   },
+   "hint": {
+    "fr": "Chacun note, tu vois tout",
+    "en": "Everyone writes, you see everything"
+   },
+   "words": [
+    "aide",
+    "soeur",
+    "frere",
+    "associe",
+    "apprenti",
+    "employe",
+    "sister",
+    "brother",
+    "partner",
+    "helper"
+   ]
+  }
+ ],
+ "sheets": [
+  {
+   "key": "order",
+   "bills": true,
+   "icon": "order",
+   "label": {
+    "fr": "Commande",
+    "en": "Order"
+   },
+   "plural": {
+    "fr": "Commandes",
+    "en": "Orders"
+   },
+   "add": {
+    "fr": "Nouvelle commande",
+    "en": "New order"
+   },
+   "title": {
+    "fr": "Quelle commande ?",
+    "en": "What is ordered?"
+   },
+   "empty": {
+    "fr": "Note ta première commande : pour qui, à quel prix, pour quand.",
+    "en": "Write your first order: for whom, at what price, for when."
+   },
+   "fields": [
+    {
+     "key": "contact",
+     "type": "contact",
+     "label": {
+      "fr": "Pour qui",
+      "en": "For whom"
+     },
+     "required": true
+    },
+    {
+     "key": "amount",
+     "type": "money",
+     "label": {
+      "fr": "Prix convenu",
+      "en": "Agreed price"
+     }
+    },
+    {
+     "key": "due",
+     "type": "date",
+     "label": {
+      "fr": "À remettre le",
+      "en": "Due on"
+     }
+    },
+    {
+     "key": "cost",
+     "type": "money",
+     "label": {
+      "fr": "Ce que la matière te coûte",
+      "en": "What the material costs you"
+     },
+     "more": true
+    },
+    {
+     "key": "lines",
+     "type": "items",
+     "label": {
+      "fr": "Articles de ton stock",
+      "en": "Items from your stock"
+     },
+     "more": true
+    },
+    {
+     "key": "place",
+     "type": "sheet",
+     "label": {
+      "fr": "Lieu",
+      "en": "Place"
+     },
+     "to": "place",
+     "more": true
+    },
+    {
+     "key": "note",
+     "type": "long",
+     "label": {
+      "fr": "Précisions",
+      "en": "Details"
+     },
+     "more": true
+    }
+   ],
+   "stages": [
+    {
+     "key": "new",
+     "label": {
+      "fr": "Commandé",
+      "en": "Ordered"
+     }
+    },
+    {
+     "key": "started",
+     "label": {
+      "fr": "Commencé",
+      "en": "Started"
+     },
+     "action": {
+      "fr": "Commencer",
+      "en": "Start"
+     }
+    },
+    {
+     "key": "ready",
+     "label": {
+      "fr": "Prêt",
+      "en": "Ready"
+     },
+     "action": {
+      "fr": "C’est prêt",
+      "en": "It is ready"
+     }
+    },
+    {
+     "key": "done",
+     "label": {
+      "fr": "Remis",
+      "en": "Handed over"
+     },
+     "end": "done",
+     "action": {
+      "fr": "Remettre",
+      "en": "Hand over"
+     }
+    },
+    {
+     "key": "cancel",
+     "label": {
+      "fr": "Annulé",
+      "en": "Cancelled"
+     },
+     "end": "cancel",
+     "action": {
+      "fr": "Annuler la commande",
+      "en": "Cancel the order"
+     }
+    }
+   ]
+  },
+  {
+   "key": "delivery",
+   "bills": true,
+   "icon": "delivery",
+   "label": {
+    "fr": "Livraison",
+    "en": "Delivery"
+   },
+   "plural": {
+    "fr": "Livraisons",
+    "en": "Deliveries"
+   },
+   "add": {
+    "fr": "Nouvelle livraison",
+    "en": "New delivery"
+   },
+   "title": {
+    "fr": "Que livres-tu ?",
+    "en": "What do you deliver?"
+   },
+   "empty": {
+    "fr": "Note une livraison : à qui, où, quand.",
+    "en": "Write a delivery: to whom, where, when."
+   },
+   "fields": [
+    {
+     "key": "contact",
+     "type": "contact",
+     "label": {
+      "fr": "À qui",
+      "en": "To whom"
+     }
+    },
+    {
+     "key": "address",
+     "type": "text",
+     "label": {
+      "fr": "Où ?",
+      "en": "Where?"
+     }
+    },
+    {
+     "key": "due",
+     "type": "date",
+     "label": {
+      "fr": "Quand ?",
+      "en": "When?"
+     }
+    },
+    {
+     "key": "amount",
+     "type": "money",
+     "label": {
+      "fr": "Prix de la livraison",
+      "en": "Delivery price"
+     },
+     "more": true
+    },
+    {
+     "key": "order",
+     "type": "sheet",
+     "label": {
+      "fr": "Commande",
+      "en": "Order"
+     },
+     "to": "order",
+     "more": true
+    },
+    {
+     "key": "who",
+     "type": "member",
+     "label": {
+      "fr": "Qui livre ?",
+      "en": "Who delivers?"
+     },
+     "more": true
+    },
+    {
+     "key": "note",
+     "type": "long",
+     "label": {
+      "fr": "Précisions",
+      "en": "Details"
+     },
+     "more": true
+    }
+   ],
+   "stages": [
+    {
+     "key": "new",
+     "label": {
+      "fr": "À livrer",
+      "en": "To deliver"
+     }
+    },
+    {
+     "key": "onway",
+     "label": {
+      "fr": "En route",
+      "en": "On the way"
+     },
+     "action": {
+      "fr": "Partir",
+      "en": "Leave"
+     }
+    },
+    {
+     "key": "done",
+     "label": {
+      "fr": "Livré",
+      "en": "Delivered"
+     },
+     "end": "done",
+     "action": {
+      "fr": "C’est livré",
+      "en": "Delivered"
+     }
+    },
+    {
+     "key": "cancel",
+     "label": {
+      "fr": "Annulé",
+      "en": "Cancelled"
+     },
+     "end": "cancel",
+     "action": {
+      "fr": "Annuler la livraison",
+      "en": "Cancel the delivery"
+     }
+    }
+   ]
+  },
+  {
+   "key": "rental",
+   "bills": true,
+   "holds": true,
+   "icon": "rental",
+   "label": {
+    "fr": "Location",
+    "en": "Rental"
+   },
+   "plural": {
+    "fr": "Locations",
+    "en": "Rentals"
+   },
+   "add": {
+    "fr": "Nouvelle location",
+    "en": "New rental"
+   },
+   "title": {
+    "fr": "Pour quelle occasion ?",
+    "en": "For what occasion?"
+   },
+   "empty": {
+    "fr": "Note une location : quoi, à qui, jusqu’à quand.",
+    "en": "Write a rental: what, to whom, until when."
+   },
+   "fields": [
+    {
+     "key": "contact",
+     "type": "contact",
+     "label": {
+      "fr": "À qui",
+      "en": "To whom"
+     },
+     "required": true
+    },
+    {
+     "key": "lines",
+     "type": "items",
+     "label": {
+      "fr": "Matériel loué",
+      "en": "What is rented"
+     }
+    },
+    {
+     "key": "start",
+     "type": "date",
+     "label": {
+      "fr": "Sort le",
+      "en": "Goes out on"
+     }
+    },
+    {
+     "key": "end",
+     "type": "date",
+     "label": {
+      "fr": "Revient le",
+      "en": "Comes back on"
+     }
+    },
+    {
+     "key": "amount",
+     "type": "money",
+     "label": {
+      "fr": "Prix de la location",
+      "en": "Rental price"
+     }
+    },
+    {
+     "key": "deposit",
+     "type": "money",
+     "label": {
+      "fr": "Caution",
+      "en": "Deposit"
+     },
+     "more": true
+    },
+    {
+     "key": "address",
+     "type": "text",
+     "label": {
+      "fr": "Où ?",
+      "en": "Where?"
+     },
+     "more": true
+    },
+    {
+     "key": "note",
+     "type": "long",
+     "label": {
+      "fr": "Précisions",
+      "en": "Details"
+     },
+     "more": true
+    }
+   ],
+   "stages": [
+    {
+     "key": "new",
+     "label": {
+      "fr": "Réservé",
+      "en": "Booked"
+     }
+    },
+    {
+     "key": "out",
+     "label": {
+      "fr": "Sorti",
+      "en": "Out"
+     },
+     "action": {
+      "fr": "Donner le matériel",
+      "en": "Hand out"
+     }
+    },
+    {
+     "key": "done",
+     "label": {
+      "fr": "Rendu",
+      "en": "Returned"
+     },
+     "end": "done",
+     "action": {
+      "fr": "Tout est revenu",
+      "en": "All is back"
+     }
+    },
+    {
+     "key": "cancel",
+     "label": {
+      "fr": "Annulé",
+      "en": "Cancelled"
+     },
+     "end": "cancel",
+     "action": {
+      "fr": "Annuler la location",
+      "en": "Cancel the rental"
+     }
+    }
+   ]
+  },
+  {
+   "key": "visit",
+   "bills": true,
+   "icon": "visit",
+   "label": {
+    "fr": "Rendez-vous",
+    "en": "Appointment"
+   },
+   "plural": {
+    "fr": "Rendez-vous",
+    "en": "Appointments"
+   },
+   "add": {
+    "fr": "Nouveau rendez-vous",
+    "en": "New appointment"
+   },
+   "title": {
+    "fr": "Pour quoi faire ?",
+    "en": "What for?"
+   },
+   "empty": {
+    "fr": "Note un rendez-vous : qui, quand, pour quoi.",
+    "en": "Write an appointment: who, when, what for."
+   },
+   "fields": [
+    {
+     "key": "contact",
+     "type": "contact",
+     "label": {
+      "fr": "Avec qui",
+      "en": "With whom"
+     }
+    },
+    {
+     "key": "due",
+     "type": "date",
+     "label": {
+      "fr": "Quel jour ?",
+      "en": "Which day?"
+     }
+    },
+    {
+     "key": "time",
+     "type": "time",
+     "label": {
+      "fr": "À quelle heure ?",
+      "en": "At what time?"
+     }
+    },
+    {
+     "key": "amount",
+     "type": "money",
+     "label": {
+      "fr": "Prix",
+      "en": "Price"
+     }
+    },
+    {
+     "key": "who",
+     "type": "member",
+     "label": {
+      "fr": "Avec quel membre ?",
+      "en": "With which member?"
+     },
+     "more": true
+    },
+    {
+     "key": "note",
+     "type": "long",
+     "label": {
+      "fr": "Précisions",
+      "en": "Details"
+     },
+     "more": true
+    }
+   ],
+   "stages": [
+    {
+     "key": "new",
+     "label": {
+      "fr": "Prévu",
+      "en": "Planned"
+     }
+    },
+    {
+     "key": "done",
+     "label": {
+      "fr": "Fait",
+      "en": "Done"
+     },
+     "end": "done",
+     "action": {
+      "fr": "C’est fait",
+      "en": "Done"
+     }
+    },
+    {
+     "key": "cancel",
+     "label": {
+      "fr": "Pas venu",
+      "en": "Did not come"
+     },
+     "end": "cancel",
+     "action": {
+      "fr": "N’est pas venu",
+      "en": "Did not come"
+     }
+    }
+   ]
+  },
+  {
+   "key": "task",
+   "icon": "task",
+   "label": {
+    "fr": "Tâche",
+    "en": "Task"
+   },
+   "plural": {
+    "fr": "Tâches",
+    "en": "Tasks"
+   },
+   "add": {
+    "fr": "Nouvelle tâche",
+    "en": "New task"
+   },
+   "title": {
+    "fr": "Que faut-il faire ?",
+    "en": "What must be done?"
+   },
+   "empty": {
+    "fr": "Rien à faire pour l’instant.",
+    "en": "Nothing to do for now."
+   },
+   "fields": [
+    {
+     "key": "due",
+     "type": "date",
+     "label": {
+      "fr": "Pour quand ?",
+      "en": "By when?"
+     }
+    },
+    {
+     "key": "who",
+     "type": "member",
+     "label": {
+      "fr": "Qui s’en occupe ?",
+      "en": "Who does it?"
+     },
+     "more": true
+    },
+    {
+     "key": "contact",
+     "type": "contact",
+     "label": {
+      "fr": "Avec qui",
+      "en": "With whom"
+     },
+     "more": true
+    },
+    {
+     "key": "order",
+     "type": "sheet",
+     "label": {
+      "fr": "Commande",
+      "en": "Order"
+     },
+     "to": "order",
+     "more": true
+    },
+    {
+     "key": "note",
+     "type": "long",
+     "label": {
+      "fr": "Précisions",
+      "en": "Details"
+     },
+     "more": true
+    }
+   ],
+   "stages": [
+    {
+     "key": "new",
+     "label": {
+      "fr": "À faire",
+      "en": "To do"
+     }
+    },
+    {
+     "key": "done",
+     "label": {
+      "fr": "Fait",
+      "en": "Done"
+     },
+     "end": "done",
+     "action": {
+      "fr": "C’est fait",
+      "en": "Done"
+     }
+    }
+   ]
+  },
+  {
+   "key": "place",
+   "icon": "place",
+   "label": {
+    "fr": "Lieu",
+    "en": "Place"
+   },
+   "plural": {
+    "fr": "Lieux",
+    "en": "Places"
+   },
+   "add": {
+    "fr": "Nouveau lieu",
+    "en": "New place"
+   },
+   "title": {
+    "fr": "Comment s’appelle ce lieu ?",
+    "en": "What is this place called?"
+   },
+   "empty": {
+    "fr": "Ajoute le marché, l’atelier ou le dépôt.",
+    "en": "Add the market, the workshop or the store room."
+   },
+   "fields": [
+    {
+     "key": "address",
+     "type": "text",
+     "label": {
+      "fr": "Adresse ou repère",
+      "en": "Address or landmark"
+     }
+    },
+    {
+     "key": "note",
+     "type": "long",
+     "label": {
+      "fr": "Précisions",
+      "en": "Details"
+     },
+     "more": true
+    }
+   ],
+   "stages": []
+  }
+ ],
+ "trades": [
+  {
+   "key": "drinks",
+   "icon": "drink",
+   "label": {
+    "fr": "Jus, boissons",
+    "en": "Juice, drinks"
+   },
+   "example": {
+    "fr": "Je fais du jus de bissap",
+    "en": "I make hibiscus juice"
+   },
+   "item": {
+    "fr": "Jus de bissap",
+    "en": "Hibiscus juice"
+   },
+   "words": [
+    "jus",
+    "bissap",
+    "boisson",
+    "juice",
+    "drinks",
+    "gingembre",
+    "smoothie",
+    "yaourt",
+    "yogurt"
+   ],
+   "modules": [
+    "making",
+    "stock"
+   ],
+   "units": [
+    {
+     "fr": "la bouteille",
+     "en": "the bottle"
+    },
+    {
+     "fr": "le sachet",
+     "en": "the bag"
+    },
+    {
+     "fr": "le litre",
+     "en": "the litre"
+    }
+   ]
+  },
+  {
+   "key": "sewing",
+   "icon": "sewing",
+   "label": {
+    "fr": "Couture",
+    "en": "Sewing"
+   },
+   "example": {
+    "fr": "Je couds des robes sur commande",
+    "en": "I sew dresses to order"
+   },
+   "item": {
+    "fr": "Robe",
+    "en": "Dress"
+   },
+   "nature": "service",
+   "words": [
+    "couture",
+    "couds",
+    "coudre",
+    "couturiere",
+    "couturier",
+    "tailleur",
+    "robe",
+    "sew",
+    "sewing",
+    "tailor",
+    "dress"
+   ],
+   "modules": [
+    "orders"
+   ],
+   "units": [
+    {
+     "fr": "la pièce",
+     "en": "each"
+    }
+   ],
+   "own": {
+    "order": {
+     "stages": [
+      {
+       "key": "new",
+       "label": {
+        "fr": "Commandé",
+        "en": "Ordered"
+       }
+      },
+      {
+       "key": "cut",
+       "label": {
+        "fr": "Coupé",
+        "en": "Cut"
+       },
+       "action": {
+        "fr": "Couper",
+        "en": "Cut"
+       }
+      },
+      {
+       "key": "sewn",
+       "label": {
+        "fr": "Cousu",
+        "en": "Sewn"
+       },
+       "action": {
+        "fr": "Coudre",
+        "en": "Sew"
+       }
+      },
+      {
+       "key": "ready",
+       "label": {
+        "fr": "Prêt",
+        "en": "Ready"
+       },
+       "action": {
+        "fr": "C’est prêt",
+        "en": "It is ready"
+       }
+      },
+      {
+       "key": "done",
+       "label": {
+        "fr": "Remis",
+        "en": "Handed over"
+       },
+       "end": "done",
+       "action": {
+        "fr": "Remettre",
+        "en": "Hand over"
+       }
+      },
+      {
+       "key": "cancel",
+       "label": {
+        "fr": "Annulé",
+        "en": "Cancelled"
+       },
+       "end": "cancel",
+       "action": {
+        "fr": "Annuler la commande",
+        "en": "Cancel the order"
+       }
+      }
+     ],
+     "fields": [
+      {
+       "key": "chest",
+       "type": "number",
+       "label": {
+        "fr": "Tour de poitrine",
+        "en": "Chest"
+       },
+       "unit": "cm",
+       "more": true,
+       "own": true
+      },
+      {
+       "key": "waist",
+       "type": "number",
+       "label": {
+        "fr": "Tour de taille",
+        "en": "Waist"
+       },
+       "unit": "cm",
+       "more": true,
+       "own": true
+      },
+      {
+       "key": "hips",
+       "type": "number",
+       "label": {
+        "fr": "Tour de hanches",
+        "en": "Hips"
+       },
+       "unit": "cm",
+       "more": true,
+       "own": true
+      },
+      {
+       "key": "length",
+       "type": "number",
+       "label": {
+        "fr": "Longueur",
+        "en": "Length"
+       },
+       "unit": "cm",
+       "more": true,
+       "own": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "resale",
+   "icon": "shoe",
+   "label": {
+    "fr": "Chaussures, habits",
+    "en": "Shoes, clothes"
+   },
+   "example": {
+    "fr": "Je vends des chaussures",
+    "en": "I sell shoes"
+   },
+   "item": {
+    "fr": "Sandales en cuir",
+    "en": "Leather sandals"
+   },
+   "words": [
+    "chaussure",
+    "sandale",
+    "basket",
+    "habit",
+    "vetement",
+    "friperie",
+    "sac",
+    "shoe",
+    "sandal",
+    "clothes",
+    "bag"
+   ],
+   "modules": [
+    "stock"
+   ],
+   "units": [
+    {
+     "fr": "la paire",
+     "en": "the pair"
+    },
+    {
+     "fr": "la pièce",
+     "en": "each"
+    }
+   ],
+   "own": {
+    "item": {
+     "fields": [
+      {
+       "key": "size",
+       "type": "text",
+       "label": {
+        "fr": "Taille, pointure",
+        "en": "Size"
+       },
+       "more": true,
+       "own": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "shop",
+   "icon": "store",
+   "label": {
+    "fr": "Boutique, alimentation",
+    "en": "Shop, groceries"
+   },
+   "example": {
+    "fr": "Je tiens une petite boutique",
+    "en": "I run a small shop"
+   },
+   "item": {
+    "fr": "Riz",
+    "en": "Rice"
+   },
+   "words": [
+    "boutique",
+    "alimentation",
+    "epicerie",
+    "magasin",
+    "shop",
+    "grocery",
+    "store",
+    "telephone",
+    "accessoire"
+   ],
+   "modules": [
+    "stock"
+   ],
+   "units": [
+    {
+     "fr": "la pièce",
+     "en": "each"
+    },
+    {
+     "fr": "le kilo",
+     "en": "the kilo"
+    },
+    {
+     "fr": "le paquet",
+     "en": "the pack"
+    }
+   ]
+  },
+  {
+   "key": "printing",
+   "icon": "cut",
+   "label": {
+    "fr": "Découpage, impression",
+    "en": "Cutting, printing"
+   },
+   "example": {
+    "fr": "Je découpe des lettres et des décors",
+    "en": "I cut letters and decorations"
+   },
+   "item": {
+    "fr": "Lettres et formes",
+    "en": "Letters and shapes"
+   },
+   "nature": "service",
+   "words": [
+    "decoupage",
+    "decoupe",
+    "impression",
+    "imprimerie",
+    "serigraphie",
+    "cutting",
+    "printing",
+    "sticker"
+   ],
+   "modules": [
+    "orders"
+   ],
+   "units": [
+    {
+     "fr": "la pièce",
+     "en": "each"
+    },
+    {
+     "fr": "le mètre",
+     "en": "the metre"
+    }
+   ]
+  },
+  {
+   "key": "hair",
+   "icon": "hair",
+   "label": {
+    "fr": "Coiffure, beauté",
+    "en": "Hair, beauty"
+   },
+   "example": {
+    "fr": "Je coiffe et je fais les ongles",
+    "en": "I do hair and nails"
+   },
+   "item": {
+    "fr": "Tresses",
+    "en": "Braids"
+   },
+   "nature": "service",
+   "words": [
+    "coiffure",
+    "coiffe",
+    "coiffeuse",
+    "coiffeur",
+    "tresse",
+    "ongle",
+    "maquillage",
+    "beaute",
+    "hair",
+    "braids",
+    "nails",
+    "beauty",
+    "barber"
+   ],
+   "modules": [
+    "visits"
+   ],
+   "units": [
+    {
+     "fr": "la prestation",
+     "en": "per service"
+    }
+   ]
+  },
+  {
+   "key": "cosmetics",
+   "icon": "cosmetic",
+   "label": {
+    "fr": "Savons, cosmétiques",
+    "en": "Soap, cosmetics"
+   },
+   "example": {
+    "fr": "Je fabrique du savon au karité",
+    "en": "I make shea soap"
+   },
+   "item": {
+    "fr": "Savon au karité",
+    "en": "Shea soap"
+   },
+   "words": [
+    "savon",
+    "cosmetique",
+    "karite",
+    "pommade",
+    "creme",
+    "parfum",
+    "soap",
+    "cosmetic",
+    "cream",
+    "perfume"
+   ],
+   "modules": [
+    "making",
+    "stock"
+   ],
+   "units": [
+    {
+     "fr": "la pièce",
+     "en": "each"
+    },
+    {
+     "fr": "le pot",
+     "en": "the jar"
+    }
+   ]
+  },
+  {
+   "key": "wood",
+   "icon": "wood",
+   "label": {
+    "fr": "Menuiserie, soudure",
+    "en": "Carpentry, welding"
+   },
+   "example": {
+    "fr": "Je fabrique des meubles sur commande",
+    "en": "I make furniture to order"
+   },
+   "item": {
+    "fr": "Table",
+    "en": "Table"
+   },
+   "nature": "service",
+   "words": [
+    "menuiserie",
+    "menuisier",
+    "meuble",
+    "soudure",
+    "soudeur",
+    "carpenter",
+    "carpentry",
+    "furniture",
+    "welding"
+   ],
+   "modules": [
+    "orders",
+    "tasks"
+   ],
+   "units": [
+    {
+     "fr": "la pièce",
+     "en": "each"
+    }
+   ],
+   "own": {
+    "order": {
+     "fields": [
+      {
+       "key": "size",
+       "type": "text",
+       "label": {
+        "fr": "Dimensions",
+        "en": "Dimensions"
+       },
+       "own": true
+      },
+      {
+       "key": "wood",
+       "type": "text",
+       "label": {
+        "fr": "Matière",
+        "en": "Material"
+       },
+       "more": true,
+       "own": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "hire",
+   "icon": "chair",
+   "label": {
+    "fr": "Location de matériel",
+    "en": "Equipment rental"
+   },
+   "example": {
+    "fr": "Je loue des chaises et des bâches",
+    "en": "I rent out chairs and tents"
+   },
+   "item": {
+    "fr": "Chaise",
+    "en": "Chair"
+   },
+   "words": [
+    "chaise",
+    "bache",
+    "sonorisation",
+    "sono",
+    "vaisselle",
+    "location",
+    "loue",
+    "chairs",
+    "tent",
+    "rental",
+    "rent"
+   ],
+   "modules": [
+    "rentals",
+    "stock"
+   ],
+   "units": [
+    {
+     "fr": "la pièce",
+     "en": "each"
+    }
+   ]
+  },
+  {
+   "key": "livestock",
+   "icon": "animal",
+   "label": {
+    "fr": "Élevage",
+    "en": "Livestock"
+   },
+   "example": {
+    "fr": "J’élève des poulets",
+    "en": "I raise chickens"
+   },
+   "item": {
+    "fr": "Poulet",
+    "en": "Chicken"
+   },
+   "words": [
+    "elevage",
+    "eleve",
+    "poulet",
+    "volaille",
+    "mouton",
+    "chevre",
+    "porc",
+    "lapin",
+    "oeuf",
+    "poisson",
+    "livestock",
+    "chicken",
+    "goat",
+    "sheep",
+    "eggs",
+    "farmed fish"
+   ],
+   "modules": [
+    "stock",
+    "tasks"
+   ],
+   "units": [
+    {
+     "fr": "la tête",
+     "en": "per head"
+    },
+    {
+     "fr": "le kilo",
+     "en": "the kilo"
+    },
+    {
+     "fr": "le plateau",
+     "en": "the tray"
+    }
+   ]
+  },
+  {
+   "key": "farming",
+   "icon": "plant",
+   "label": {
+    "fr": "Culture, maraîchage",
+    "en": "Farming, vegetables"
+   },
+   "example": {
+    "fr": "Je cultive des tomates",
+    "en": "I grow tomatoes"
+   },
+   "item": {
+    "fr": "Tomates",
+    "en": "Tomatoes"
+   },
+   "words": [
+    "culture",
+    "cultive",
+    "champ",
+    "maraichage",
+    "tomate",
+    "mais",
+    "manioc",
+    "legume",
+    "farm",
+    "grow",
+    "crops",
+    "vegetables"
+   ],
+   "modules": [
+    "stock",
+    "tasks"
+   ],
+   "units": [
+    {
+     "fr": "le kilo",
+     "en": "the kilo"
+    },
+    {
+     "fr": "le sac",
+     "en": "the sack"
+    },
+    {
+     "fr": "le panier",
+     "en": "the basket"
+    }
+   ]
+  },
+  {
+   "key": "transport",
+   "icon": "transport",
+   "label": {
+    "fr": "Transport, courses",
+    "en": "Transport, errands"
+   },
+   "example": {
+    "fr": "Je fais le taxi-moto",
+    "en": "I drive a motorbike taxi"
+   },
+   "item": {
+    "fr": "Course",
+    "en": "Trip"
+   },
+   "nature": "service",
+   "words": [
+    "transport",
+    "taxi",
+    "moto",
+    "zemidjan",
+    "zem",
+    "chauffeur",
+    "coursier",
+    "camion",
+    "driver",
+    "motorbike",
+    "truck"
+   ],
+   "modules": [],
+   "units": [
+    {
+     "fr": "la course",
+     "en": "per trip"
+    },
+    {
+     "fr": "la journée",
+     "en": "per day"
+    }
+   ]
+  },
+  {
+   "key": "food",
+   "icon": "food",
+   "label": {
+    "fr": "Cuisine, traiteur",
+    "en": "Cooking, catering"
+   },
+   "example": {
+    "fr": "Je cuisine pour des fêtes",
+    "en": "I cook for parties"
+   },
+   "item": {
+    "fr": "Plat du jour",
+    "en": "Dish of the day"
+   },
+   "words": [
+    "cuisine",
+    "traiteur",
+    "restaurant",
+    "repas",
+    "plat",
+    "beignet",
+    "gateau",
+    "patisserie",
+    "pain",
+    "boulangerie",
+    "catering",
+    "cooking",
+    "meal",
+    "cake",
+    "bakery",
+    "bread"
+   ],
+   "modules": [
+    "making",
+    "orders"
+   ],
+   "units": [
+    {
+     "fr": "le plat",
+     "en": "the dish"
+    },
+    {
+     "fr": "la pièce",
+     "en": "each"
+    }
+   ],
+   "own": {
+    "order": {
+     "fields": [
+      {
+       "key": "guests",
+       "type": "number",
+       "label": {
+        "fr": "Nombre de personnes",
+        "en": "Number of guests"
+       },
+       "own": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "repair",
+   "icon": "repair",
+   "label": {
+    "fr": "Réparation",
+    "en": "Repair"
+   },
+   "example": {
+    "fr": "Je répare des téléphones",
+    "en": "I repair phones"
+   },
+   "item": {
+    "fr": "Changement d’écran",
+    "en": "Screen replacement"
+   },
+   "nature": "service",
+   "words": [
+    "reparation",
+    "repare",
+    "reparer",
+    "depannage",
+    "mecanique",
+    "mecanicien",
+    "electricien",
+    "plomberie",
+    "repair",
+    "mechanic",
+    "electrician",
+    "plumber",
+    "fix"
+   ],
+   "modules": [
+    "orders"
+   ],
+   "units": [
+    {
+     "fr": "la réparation",
+     "en": "per repair"
+    }
+   ],
+   "own": {
+    "order": {
+     "fields": [
+      {
+       "key": "device",
+       "type": "text",
+       "label": {
+        "fr": "Appareil, marque",
+        "en": "Device, brand"
+       },
+       "own": true
+      },
+      {
+       "key": "fault",
+       "type": "text",
+       "label": {
+        "fr": "Panne",
+        "en": "Fault"
+       },
+       "own": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "teaching",
+   "icon": "school",
+   "label": {
+    "fr": "Cours, formation",
+    "en": "Lessons, training"
+   },
+   "example": {
+    "fr": "Je donne des cours du soir",
+    "en": "I give evening classes"
+   },
+   "item": {
+    "fr": "Heure de cours",
+    "en": "Hour of lesson"
+   },
+   "nature": "service",
+   "words": [
+    "cours",
+    "formation",
+    "formatrice",
+    "formateur",
+    "repetiteur",
+    "enseigne",
+    "lesson",
+    "teach",
+    "training",
+    "tutor"
+   ],
+   "modules": [
+    "visits"
+   ],
+   "units": [
+    {
+     "fr": "l’heure",
+     "en": "per hour"
+    },
+    {
+     "fr": "le mois",
+     "en": "per month"
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "icon": "store",
+   "label": {
+    "fr": "Autre chose",
+    "en": "Something else"
+   },
+   "example": {
+    "fr": "Dis-le avec tes mots",
+    "en": "Say it in your own words"
+   },
+   "item": {
+    "fr": "Ce que tu vends",
+    "en": "What you sell"
+   },
+   "words": [],
+   "modules": [],
+   "units": [
+    {
+     "fr": "la pièce",
+     "en": "each"
+    }
+   ]
+  }
+ ],
+ "offers": [
+  {
+   "module": "deliveries",
+   "metric": "transport",
+   "min": 3
+  },
+  {
+   "module": "members",
+   "metric": "wages",
+   "min": 3
+  },
+  {
+   "module": "orders",
+   "metric": "advances",
+   "min": 2
+  },
+  {
+   "module": "stock",
+   "metric": "itemBuys",
+   "min": 2
+  },
+  {
+   "module": "making",
+   "metric": "supplies",
+   "min": 3
+  }
+ ]
+}
