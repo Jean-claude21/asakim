@@ -8,18 +8,27 @@ type Json = Record<string, any>;
 /** The outside service: a sentence or a picture in, JSON out; a voice in, words out. */
 export interface Brain {
   think(rules: string, ask: string, picture?: string): Promise<Json>;
-  hear(audio: Buffer, mime: string, lang: string): Promise<string>;
+  hear(audio: Buffer, mime: string, lang: string, names: string): Promise<string>;
 }
+
+/** An example of what is said, so that short words and first names are heard right. */
+const prompts = {
+  fr: 'Un commerçant dit ce qu’il vient de faire : « J’ai vendu trois jus à Awa, elle paie demain. J’ai acheté du sucre à crédit. » Noms :',
+  en: 'A shopkeeper says what they just did: “I sold three juices to Awa, she pays tomorrow. I bought sugar on credit.” Names:',
+};
 
 export function openai(key: string, model: string, ear: string): Brain {
   const headers = { authorization: `Bearer ${key}` };
   const answer = async (r: Response) => {
-    if (!r.ok) throw new Error(`ai ${r.status}`);
+    if (!r.ok) {
+      const why = (await r.json().catch(() => null)) as Json | null;
+      throw new Error(`${r.status} ${why?.error?.code ?? ''} ${why?.error?.param ?? ''}`);
+    }
     return (await r.json()) as Json;
   };
   return {
     async think(rules, ask, picture) {
-      const content: Json[] = [{ type: 'input_text', text: ask }];
+      const content: Json[] = [{ type: 'input_text', text: `${ask}\nAnswer in JSON.` }];
       if (picture) content.push({ type: 'input_image', image_url: `data:image/jpeg;base64,${picture}` });
       const j = await answer(
         await fetch('https://api.openai.com/v1/responses', {
@@ -40,12 +49,12 @@ export function openai(key: string, model: string, ear: string): Brain {
       const text = (j.output ?? []).flatMap((o: Json) => o.content ?? []).find((c: Json) => c.type === 'output_text')?.text;
       return JSON.parse(text ?? '{}');
     },
-    async hear(audio, mime, lang) {
+    async hear(audio, mime, lang, names) {
       const form = new FormData();
       const kind = mime.includes('webm') ? 'webm' : mime.includes('wav') ? 'wav' : mime.includes('ogg') ? 'ogg' : 'm4a';
       form.set('model', ear);
       form.set('file', new Blob([new Uint8Array(audio)], { type: mime }), `voice.${kind}`);
-      form.set('prompt', 'A small business owner in Africa says what they just sold, bought, spent or were paid.');
+      form.set('prompt', prompts[lang === 'en' ? 'en' : 'fr'] + (names ? ` ${names}.` : ''));
       form.append('languages[]', lang);
       const j = await answer(
         await fetch('https://api.openai.com/v1/audio/transcriptions', { method: 'POST', headers, body: form, signal: AbortSignal.timeout(50_000) }),
@@ -113,7 +122,7 @@ export async function ai(kind: string, db: Db, brain: Brain | null, p: Person, j
   try {
     switch (kind) {
       case 'hear':
-        return { text: await brain.hear(Buffer.from(audio, 'base64'), String(j.mime ?? 'audio/mp4').slice(0, 60), j.lang === 'en' ? 'en' : 'fr') };
+        return { text: await brain.hear(Buffer.from(audio, 'base64'), String(j.mime ?? 'audio/mp4').slice(0, 60), j.lang === 'en' ? 'en' : 'fr', String(j.names ?? '').slice(0, 600)) };
       case 'receipt':
         return await brain.think(receipt, `Lists: ${context}`, picture);
       case 'describe':

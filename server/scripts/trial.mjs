@@ -96,8 +96,8 @@ check('T12', 'AI: a question gives a question, never a number', c.j.question?.me
 const d = await call('/v1/ai/describe', { text: 'je lave des voitures et le week-end je loue des bâches', lang: 'fr' }, afi.token);
 check('T13', 'AI: an uncommon trade still gets a model', d.j.businesses?.length === 2 && d.j.businesses[1].modules.includes('rentals'), JSON.stringify(d.j).slice(0, 220));
 if (process.env.VOICE) {
-  const v = await call('/v1/ai/hear', { audio: readFileSync(process.env.VOICE).toString('base64'), mime: 'audio/wav', lang: 'fr' }, afi.token);
-  check('T14', 'voice becomes words', /bissap/i.test(v.j.text ?? ''), `${v.j.text} · ${v.ms} ms`);
+  const v = await call('/v1/ai/hear', { audio: readFileSync(process.env.VOICE).toString('base64'), mime: 'audio/wav', lang: 'fr', names: 'Yawa, Bissap' }, afi.token);
+  check('T14', 'voice becomes words', /bissap/i.test(v.j.text ?? '') && /yawa/i.test(v.j.text) && /demain/i.test(v.j.text), `${v.j.text} · ${v.ms} ms`);
 }
 if (process.env.RECEIPT) {
   const p = await call('/v1/ai/receipt', { picture: readFileSync(process.env.RECEIPT).toString('base64'), lang: 'fr', context }, afi.token);
