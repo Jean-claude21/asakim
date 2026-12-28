@@ -1,0 +1,15 @@
+name: asakim_data
+publish_to: none
+version: 0.1.0
+resolution: workspace
+environment:
+  sdk: ^3.13.0
+dependencies:
+  flutter:
+    sdk: flutter
+  asakim_engine: ^0.1.0
+  hive_ce: ^2.27.0
+  http: ^1.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

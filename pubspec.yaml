@@ -1,0 +1,30 @@
+name: asakim_workspace
+publish_to: none
+environment:
+  sdk: ^3.13.0
+workspace:
+  - packages/asakim_engine
+  - packages/asakim_data
+  - packages/asakim_ui
+  - apps/asakim
+dev_dependencies:
+  melos: ^8.9.0
+  very_good_analysis: ^11.0.0
+melos:
+  scripts:
+    generate:
+      exec:
+        command: dart run build_runner build --delete-conflicting-outputs
+        concurrency: 1
+      packageFilters:
+        dependsOn: build_runner
+    analyze:
+      run: dart analyze --fatal-infos packages apps
+    test:
+      exec:
+        command: flutter test
+        concurrency: 2
+      packageFilters:
+        dirExists: test
+    check:
+      run: dart run tool/check.dart

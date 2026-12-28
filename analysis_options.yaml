@@ -1,0 +1,23 @@
+include: package:very_good_analysis/analysis_options.yaml
+analyzer:
+  exclude: ["**/*.g.dart", "**/*.router.dart", "**/*.locator.dart", "**/l10n/gen/**", "**/build/**"]
+  language:
+    strict-raw-types: true
+linter:
+  rules:
+    public_member_api_docs: false
+    lines_longer_than_80_chars: false
+    sort_pub_dependencies: false
+    always_put_required_named_parameters_first: false
+    avoid_positional_boolean_parameters: false
+    cascade_invocations: false
+    prefer_int_literals: false
+    unnecessary_library_name: false
+    unnecessary_type_name_in_constructor: false
+    prefer_if_elements_to_conditional_expressions: false
+    sort_constructors_first: false
+    comment_references: false
+    async_return_with_no_await: false
+    use_setters_to_change_properties: false
+formatter:
+  page_width: 110
