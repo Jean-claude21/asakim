@@ -18,3 +18,6 @@
 | D-014 | Boutique en ligne, comptabilité officielle, encaissement et crédit restent dehors | Chacun est un métier à part. |
 | D-015 | Une photo est réduite puis gardée dans la fiche elle-même | Elle suit la synchronisation et la sauvegarde, sans service de fichiers à part. |
 | D-016 | Un membre est invité sur des activités choisies, jamais sur tout le carnet par défaut | Celle qui vend le jus ne voit pas la couture. |
+| D-017 | Changer de monnaie garde les chiffres écrits : 500 reste 500 | L'argent est gardé en plus petite unité ; sans cela, 500 F devenait 5 cedis. |
+| D-018 | Un gain sans coût connu est signalé : « Combien te coûte… ? » | Sinon tout le prix de vente passe pour un gain. |
+| D-019 | On n'alerte sur le stock que si la personne l'a déjà compté | Une alerte sur un nombre jamais donné n'a pas de sens. |

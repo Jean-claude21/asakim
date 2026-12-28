@@ -13,7 +13,7 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Les pages ne disent que ce qui existe | à faire |
-| C2 | Le code protège l’ouverture | à faire |
-| C3 | Un non-administrateur reçoit « introuvable » | à faire |
-| C4 | Supprimer le compte efface les données du serveur | à faire |
+| C1 | Les pages ne disent que ce qui existe | Essai réel T18, relecture avec le code |
+| C2 | Le code protège l’ouverture | `account_test` : code de verrouillage |
+| C3 | Un non-administrateur reçoit « introuvable » | `server.test` et essai réel T17 |
+| C4 | Supprimer le compte efface les données du serveur | `server.test` et essai réel T19 |

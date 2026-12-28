@@ -12,8 +12,8 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Deux téléphones finissent avec le même carnet | à faire |
-| C2 | Rejouer un envoi ne double rien | à faire |
-| C3 | Un vendeur ne reçoit aucun coût, dépense ni prélèvement (vérifié dans la réponse du serveur) | à faire |
-| C4 | Une autre personne reçoit « introuvable » | à faire |
-| C5 | Retirer un membre coupe l’accès tout de suite | à faire |
+| C1 | Deux téléphones finissent avec le même carnet | `server.test` et essai réel T04 |
+| C2 | Rejouer un envoi ne double rien | Essai réel T05 |
+| C3 | Un vendeur ne reçoit aucun coût, dépense ni prélèvement (vérifié dans la réponse du serveur) | `server.test` et essai réel T07 |
+| C4 | Une autre personne reçoit « introuvable » | `server.test` et essai réel T08 |
+| C5 | Retirer un membre coupe l’accès tout de suite | `server.test` et essai réel T09 |

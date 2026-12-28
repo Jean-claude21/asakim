@@ -12,7 +12,7 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Du lancement au premier geste sans compte ni réseau | à faire |
-| C2 | Tout peut être passé sans bloquer | à faire |
-| C3 | Fermer et rouvrir garde tout | à faire |
-| C4 | Un fichier abîmé ne vide pas le carnet | à faire |
+| C1 | Du lancement au premier geste sans compte ni réseau | `afi_test`, premier parcours |
+| C2 | Tout peut être passé sans bloquer | `people_test`, Sena et Kossi passent les questions |
+| C3 | Fermer et rouvrir garde tout | `afi_test` : fermer et rouvrir |
+| C4 | Un fichier abîmé ne vide pas le carnet | `notebook_test` : fiche abîmée |

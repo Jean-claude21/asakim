@@ -11,7 +11,7 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Douze métiers très différents montés avec le même moteur | à faire |
-| C2 | Chaque texte existe en français et en anglais | à faire |
-| C3 | Une nouvelle activité a cinq sections au plus | à faire |
-| C4 | Un métier inconnu se monte avec les questions | à faire |
+| C1 | Douze métiers très différents montés avec le même moteur | `clerk_test` : « every trade runs a whole day » |
+| C2 | Chaque texte existe en français et en anglais | `words_test` et `tool/check.dart` |
+| C3 | Une nouvelle activité a cinq sections au plus | `words_test` : cinq sections au plus |
+| C4 | Un métier inconnu se monte avec les questions | `words_test` : une phrase trouve les modules |

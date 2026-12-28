@@ -12,9 +12,9 @@
 
 | N° | Critère | Preuve |
 |---|---|---|
-| C1 | Un exemple complet recalculé à la main donne les mêmes chiffres | à faire |
-| C2 | La matière n’est jamais comptée deux fois | à faire |
-| C3 | Une avance ne crée ni gain ni dette | à faire |
-| C4 | Supprimer ou corriger un geste ancien remet tout juste | à faire |
-| C5 | Aucun nombre à virgule dans l’argent | à faire |
-| C6 | 10 000 gestes se calculent en moins de 500 ms | à faire |
+| C1 | Un exemple complet recalculé à la main donne les mêmes chiffres | `books_test` : fabriquer puis vendre, commande, prêt entre activités |
+| C2 | La matière n’est jamais comptée deux fois | `books_test` : « the material is counted once » |
+| C3 | Une avance ne crée ni gain ni dette | `books_test` : « an advance is neither a gain nor a debt » |
+| C4 | Supprimer ou corriger un geste ancien remet tout juste | `books_test` : « correcting an old gesture corrects everything » |
+| C5 | Aucun nombre à virgule dans l’argent | Montants entiers partout ; `scale_test` pour le changement de monnaie |
+| C6 | 10 000 gestes se calculent en moins de 500 ms | `books_test` : 10 000 gestes |
