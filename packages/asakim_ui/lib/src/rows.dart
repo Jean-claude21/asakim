@@ -136,7 +136,7 @@ class ASums extends StatelessWidget {
               children: [
                 Expanded(child: Text(a, style: Type.body.copyWith(color: Tone.soft))),
                 const SizedBox(width: 12),
-                Flexible(child: Text(b, style: Type.amount, textAlign: TextAlign.right)),
+                Expanded(child: Text(b, style: Type.amount, textAlign: TextAlign.right)),
               ],
             ),
           ),
