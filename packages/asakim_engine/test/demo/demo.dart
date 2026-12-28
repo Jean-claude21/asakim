@@ -36,7 +36,7 @@ void main(List<String> args) {
   final chairs = open('hire', 'Chaises à louer', ['rentals', 'places']).id;
 
   final cash = one(c.box('Espèces', 'cash', 60000).put({'order': 0})).id;
-  final mobile = one(c.box('Mobile Money', 'phone', 25000).put({'order': 1})).id;
+  final mobile = one(c.box('Mobile Money', 'mobile', 25000).put({'order': 1})).id;
 
   final yawa = one(c.contact('Yawa', business: juice)).id;
   final ama = one(c.contact('Ama', business: sewing)).id;

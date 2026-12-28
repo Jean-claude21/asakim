@@ -37,6 +37,9 @@ extension Say on BuildContext {
     return f.format(x);
   }
 
+  /// The same day inside a sentence: « depuis hier », « mer. 30 déc. ».
+  String dayInside(Day d) => daysBetween(ledgerNow.today, d).abs() <= 1 ? day(d).toLowerCase() : day(d);
+
   String month(Day d) => DateFormat.MMMM(lang).format(dateOf(d));
 
   /// The text of the catalog, or the person's own words.
