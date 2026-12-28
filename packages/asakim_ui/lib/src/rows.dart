@@ -32,12 +32,12 @@ class ARow extends StatelessWidget {
   Widget build(BuildContext context) {
     // With large text, the value goes under the title rather than squeezing it.
     final large = MediaQuery.textScalerOf(context).scale(15) > 20;
-    final amount = value == null
+    final amount = value == null && valueSub == null
         ? null
         : Column(
             crossAxisAlignment: large ? CrossAxisAlignment.start : CrossAxisAlignment.end,
             children: [
-              Text(value!, style: Type.amount.copyWith(color: valueColor)),
+              if (value != null) Text(value!, style: Type.amount.copyWith(color: valueColor)),
               if (valueSub != null) Text(valueSub!, style: Type.small),
             ],
           );

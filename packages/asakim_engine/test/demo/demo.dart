@@ -144,7 +144,7 @@ void main(List<String> args) {
   log(8, sell(shoes, sandals, 1, 6500, credit: true, who: kodjo, due: ago(-2)));
 
   final types = {for (final t in catalog.sheetTypes) t.key: t};
-  final orders = types['order']!;
+  final orders = Setup(catalog, Business(recs[sewing]!)).type('order')!;
   // Finished dresses, each stage in its day.
   for (final (n, who, title, amount, cost) in [
     (50, essi, 'Robe en pagne', 18000, 6500),
@@ -166,7 +166,7 @@ void main(List<String> args) {
         ),
       ),
     ).firstWhere((r) => r.kind == Kind.sheet);
-    for (final (d, key) in [(n - 2, 'started'), (n - 6, 'ready')]) {
+    for (final (d, key) in [(n - 2, 'cut'), (n - 4, 'sewn'), (n - 6, 'ready')]) {
       s = keep(at(d).stage(s, orders, orders.stages.firstWhere((x) => x.key == key))).first;
     }
     keep(
@@ -190,7 +190,7 @@ void main(List<String> args) {
       ),
     ),
   ).firstWhere((r) => r.kind == Kind.sheet);
-  keep(at(2).stage(open1, orders, orders.stages.firstWhere((x) => x.key == 'started')));
+  keep(at(2).stage(open1, orders, orders.stages.firstWhere((x) => x.key == 'cut')));
   one(at(2).note(open1, text: 'Manches trois quarts, ceinture dans le même tissu.'));
   log(
     4,
