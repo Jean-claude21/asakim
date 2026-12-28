@@ -1,3 +1,4 @@
+import 'package:asakim_ui/src/controls.dart';
 import 'package:asakim_ui/src/theme.dart';
 import 'package:flutter/material.dart';
 
@@ -140,7 +141,7 @@ class ASection extends StatelessWidget {
             child: Row(
               children: [
                 Expanded(child: Semantics(header: true, child: Text(title, style: Type.heading))),
-                ?action,
+                if (action case final ALink a) a.atEnd else ?action,
               ],
             ),
           ),

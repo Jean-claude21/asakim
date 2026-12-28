@@ -73,12 +73,16 @@ class AButton extends StatelessWidget {
 
 /// A short action written in the brand colour.
 class ALink extends StatelessWidget {
-  const ALink(this.label, {required this.onTap, this.icon, this.danger = false, super.key});
+  const ALink(this.label, {required this.onTap, this.icon, this.danger = false, this.end = false, super.key});
 
   final String label;
   final VoidCallback onTap;
   final IconData? icon;
   final bool danger;
+
+  /// Written against the right edge, under the figures.
+  final bool end;
+  ALink get atEnd => ALink(label, onTap: onTap, icon: icon, danger: danger, end: true, key: key);
 
   @override
   Widget build(BuildContext context) {
@@ -92,6 +96,7 @@ class ALink extends StatelessWidget {
           constraints: const BoxConstraints(minHeight: 48, minWidth: 48),
           child: Row(
             mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: end ? MainAxisAlignment.end : MainAxisAlignment.start,
             children: [
               if (icon != null) ...[Icon(icon, size: 20, color: c), const SizedBox(width: 8)],
               Flexible(child: Text(label, style: Type.strong.copyWith(color: c, fontSize: 14))),

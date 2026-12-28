@@ -25,6 +25,7 @@ void main() {
     await p.tap('Ouvrir mon carnet');
     await p.shot('07-home-empty');
     expect(p.ledger.mine, hasLength(2));
+    expect(p.ledger.mine.first.trade, 'drinks', reason: 'what she said first comes first');
     expect(p.ledger.books.cash, 10000);
 
     await p.say('J’ai vendu 3 bissap à Yawa, elle paie demain');

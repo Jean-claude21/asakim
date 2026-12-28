@@ -156,12 +156,14 @@ class FirstDayViewModel extends LedgerModel {
   Future<String> create() async {
     final c = ledger.clerk();
     final out = <Rec>[];
+    // In the order the person said them.
+    var order = ledger.notebook.of(Kind.business).length;
     for (final p in plans) {
       final modules = [
         for (final m in ledger.catalog.modules)
           if (p.modules.contains(m.key)) m.key,
       ];
-      final b = c.business(p.trade, p.name, modules);
+      final b = c.business(p.trade, p.name, modules).put({'order': order++});
       out.add(b);
       if (p.item.trim().isNotEmpty) {
         out.add(
