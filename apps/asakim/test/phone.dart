@@ -17,13 +17,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
+const _dot = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==';
+
 /// What the app asked the phone to do.
 class FakeDevice extends Device {
   FakeDevice();
   final List<String> done = [];
 
   @override
-  Future<String?> picture({required bool camera}) async => null;
+  Future<String?> picture({required bool camera}) async => _dot;
   @override
   Future<bool> open(String url) async {
     done.add(url);
