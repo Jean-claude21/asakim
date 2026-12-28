@@ -37,6 +37,15 @@ def shot(name):
     (OUT / f'{name}.png').write_bytes(adb('exec-out', 'screencap', '-p', raw=True))
 
 
+def wait_for_the_phone(seen):
+    """A slow emulator says its own launcher does not respond. The same words about Asakim stay a failure."""
+    stuck = [w for w, _, _ in seen if re.search(r"(Launcher|System UI) isn't responding", w)]
+    for words, _, (x0, y0, x1, y1) in seen if stuck else []:
+        if words == 'Wait':
+            print(f'NOTE  {stuck[0]}: waited', flush=True)
+            adb('shell', 'input', 'tap', str((x0 + x1) // 2), str((y0 + y1) // 2))
+
+
 def find(what, kind='', seconds=40):
     end = time.time() + seconds
     seen = []
@@ -45,6 +54,7 @@ def find(what, kind='', seconds=40):
         for words, cls, box in seen:
             if re.search(what, words) and kind in cls and len(box) == 4 and box[3] > box[1]:
                 return box
+        wait_for_the_phone(seen)
         time.sleep(1)
     shot('failed')
     raise SystemExit(f'FAIL  « {what} » is not on the screen. Seen: {[w for w, _, _ in seen if w]}')
