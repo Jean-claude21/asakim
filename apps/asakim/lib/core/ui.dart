@@ -32,10 +32,19 @@ extension Say on BuildContext {
     if (n == 0) return t.today;
     if (n == 1) return t.tomorrow;
     if (n == -1) return t.yesterday;
+    return date(d);
+  }
+
+  /// The date itself, even for today: « du 1 déc. au 28 déc. ».
+  String date(Day d) {
+    final today = ledgerNow.today;
     final x = dateOf(d);
-    final f = x.year == dateOf(today).year || n.abs() < 60 ? DateFormat.MMMEd(lang) : DateFormat.yMMMd(lang);
+    final f = x.year == dateOf(today).year || daysBetween(today, d).abs() < 60 ? DateFormat.MMMEd(lang) : DateFormat.yMMMd(lang);
     return f.format(x);
   }
+
+  /// The same day inside a sentence: « depuis hier », « mer. 30 déc. ».
+  String dayInside(Day d) => daysBetween(ledgerNow.today, d).abs() <= 1 ? day(d).toLowerCase() : day(d);
 
   String month(Day d) => DateFormat.MMMM(lang).format(dateOf(d));
 

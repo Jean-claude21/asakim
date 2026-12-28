@@ -36,7 +36,7 @@ void main(List<String> args) {
   final chairs = open('hire', 'Chaises à louer', ['rentals', 'places']).id;
 
   final cash = one(c.box('Espèces', 'cash', 60000).put({'order': 0})).id;
-  final mobile = one(c.box('Mobile Money', 'phone', 25000).put({'order': 1})).id;
+  final mobile = one(c.box('Mobile Money', 'mobile', 25000).put({'order': 1})).id;
 
   final yawa = one(c.contact('Yawa', business: juice)).id;
   final ama = one(c.contact('Ama', business: sewing)).id;
@@ -66,7 +66,7 @@ void main(List<String> args) {
       );
 
   for (var n = 56; n >= 0; n--) {
-    if (n % 4 == 0) {
+    if (n % 7 == 0) {
       log(
         n,
         Draft(
@@ -144,7 +144,7 @@ void main(List<String> args) {
   log(8, sell(shoes, sandals, 1, 6500, credit: true, who: kodjo, due: ago(-2)));
 
   final types = {for (final t in catalog.sheetTypes) t.key: t};
-  final orders = types['order']!;
+  final orders = Setup(catalog, Business(recs[sewing]!)).type('order')!;
   // Finished dresses, each stage in its day.
   for (final (n, who, title, amount, cost) in [
     (50, essi, 'Robe en pagne', 18000, 6500),
@@ -166,7 +166,7 @@ void main(List<String> args) {
         ),
       ),
     ).firstWhere((r) => r.kind == Kind.sheet);
-    for (final (d, key) in [(n - 2, 'started'), (n - 6, 'ready')]) {
+    for (final (d, key) in [(n - 2, 'cut'), (n - 4, 'sewn'), (n - 6, 'ready')]) {
       s = keep(at(d).stage(s, orders, orders.stages.firstWhere((x) => x.key == key))).first;
     }
     keep(
@@ -190,7 +190,7 @@ void main(List<String> args) {
       ),
     ),
   ).firstWhere((r) => r.kind == Kind.sheet);
-  keep(at(2).stage(open1, orders, orders.stages.firstWhere((x) => x.key == 'started')));
+  keep(at(2).stage(open1, orders, orders.stages.firstWhere((x) => x.key == 'cut')));
   one(at(2).note(open1, text: 'Manches trois quarts, ceinture dans le même tissu.'));
   log(
     4,
@@ -201,7 +201,7 @@ void main(List<String> args) {
       credit: true,
       contact: dede,
       due: ago(-4),
-      label: 'Pagne, 6 yards',
+      use: 'supply', label: 'Pagne, 6 yards',
       box: cash,
     ),
   );

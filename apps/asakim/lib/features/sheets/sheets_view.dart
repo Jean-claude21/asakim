@@ -107,7 +107,7 @@ class AgendaView extends StackedView<AgendaViewModel> {
         if (late.isNotEmpty) ASection(t.late, top: 0, children: [for (final s in late) SheetRow(s, withBusiness: many)]),
         for (final d in days)
           ASection(context.day(d), top: late.isEmpty && d == days.first ? 0 : 20, children: [
-            for (final s in all.where((s) => s.due == d)) SheetRow(s, withBusiness: many),
+            for (final s in all.where((s) => s.due == d)) SheetRow(s, withBusiness: many, withDay: false),
           ]),
         if (free.isNotEmpty) ASection(t.noDate, top: 20, children: [for (final s in free) SheetRow(s, withBusiness: many)]),
       ],

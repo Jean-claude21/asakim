@@ -48,10 +48,17 @@ class MoveFormViewModel extends LedgerModel {
     if (d.type == MoveType.transfer && d.toBox == null) {
       d.toBox = ledger.boxes().where((b) => b.rec.id != d.box).firstOrNull?.rec.id;
     }
+    _supply();
     details = editing && (d.label.isNotEmpty || d.photo != null);
     sharing = false;
     parts = {};
     missing = {};
+  }
+
+  /// Who keeps no goods buys to make or to serve.
+  void _supply() {
+    if (d.type != MoveType.buy || editing || d.business == null || d.lines.isNotEmpty || d.newItem != null) return;
+    if (!(ledger.business(d.business)?.has('stock') ?? false) && items.isEmpty) d.use = 'supply';
   }
 
   /// Where this kind of gesture makes sense.
@@ -104,6 +111,7 @@ class MoveFormViewModel extends LedgerModel {
       ..newItem = known == null ? said : null;
     if (!_typed && said == null) d.amount = 0;
     if (!ledger.boxes(id).any((b) => b.rec.id == d.box)) d.box = _usualBox();
+    _supply();
   });
 
   int priceOf(Item i) => switch (d.type) {

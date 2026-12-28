@@ -32,12 +32,12 @@ class ARow extends StatelessWidget {
   Widget build(BuildContext context) {
     // With large text, the value goes under the title rather than squeezing it.
     final large = MediaQuery.textScalerOf(context).scale(15) > 20;
-    final amount = value == null
+    final amount = value == null && valueSub == null
         ? null
         : Column(
             crossAxisAlignment: large ? CrossAxisAlignment.start : CrossAxisAlignment.end,
             children: [
-              Text(value!, style: Type.amount.copyWith(color: valueColor)),
+              if (value != null) Text(value!, style: Type.amount.copyWith(color: valueColor)),
               if (valueSub != null) Text(valueSub!, style: Type.small),
             ],
           );
@@ -136,7 +136,7 @@ class ASums extends StatelessWidget {
               children: [
                 Expanded(child: Text(a, style: Type.body.copyWith(color: Tone.soft))),
                 const SizedBox(width: 12),
-                Flexible(child: Text(b, style: Type.amount, textAlign: TextAlign.right)),
+                Expanded(child: Text(b, style: Type.amount, textAlign: TextAlign.right)),
               ],
             ),
           ),
@@ -157,22 +157,26 @@ class ASums extends StatelessWidget {
 
 /// The only coloured block: something that deserves attention, with what to do about it.
 class ANotice extends StatelessWidget {
-  const ANotice({required this.title, this.body, this.actions = const [], super.key});
+  const ANotice({required this.title, this.body, this.actions = const [], this.calm = false, super.key});
 
   final String title;
   final String? body;
   final List<Widget> actions;
 
+  /// An answer, not a warning.
+  final bool calm;
+  Color get _ink => calm ? Tone.text : Tone.onNotice;
+
   @override
   Widget build(BuildContext context) => Container(
     margin: const EdgeInsets.symmetric(horizontal: Gap.side),
     padding: EdgeInsets.fromLTRB(16, 14, 16, actions.isEmpty ? 14 : 2),
-    decoration: BoxDecoration(color: Tone.notice, borderRadius: BorderRadius.circular(8)),
+    decoration: BoxDecoration(color: calm ? Tone.brandTint : Tone.notice, borderRadius: BorderRadius.circular(8)),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(title, style: Type.strong.copyWith(color: Tone.onNotice)),
-        if (body != null) Text(body!, style: Type.body.copyWith(color: Tone.onNotice)),
+        Text(title, style: Type.strong.copyWith(color: _ink)),
+        if (body != null) Text(body!, style: Type.body.copyWith(color: _ink)),
         if (actions.isNotEmpty) Wrap(spacing: 24, children: actions),
       ],
     ),

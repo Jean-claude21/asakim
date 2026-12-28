@@ -34,7 +34,7 @@ class DebtsPage extends StackedView<DebtsViewModel> {
       return ARow(
         title: l.contact(d.contact)?.name ?? (sheet == null ? t.someone : Sheet(sheet).title),
         sub: [
-          if (d.due != null) late ? t.lateSince(context.day(d.due!)) : t.promised(context.day(d.due!))
+          if (d.due != null) late ? t.lateSince(context.dayInside(d.due!)) : t.promised(context.dayInside(d.due!))
           else if (d.since != null) t.sinceDays(daysBetween(d.since!, l.today)),
           if (l.mine.length > 1) d.businesses.map((b) => l.business(b)?.name).whereType<String>().join(', '),
         ].where((x) => x.isNotEmpty).join(' · '),
