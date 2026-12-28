@@ -21,3 +21,5 @@
 | D-017 | Changer de monnaie garde les chiffres écrits : 500 reste 500 | L'argent est gardé en plus petite unité ; sans cela, 500 F devenait 5 cedis. |
 | D-018 | Un gain sans coût connu est signalé : « Combien te coûte… ? » | Sinon tout le prix de vente passe pour un gain. |
 | D-019 | On n'alerte sur le stock que si la personne l'a déjà compté | Une alerte sur un nombre jamais donné n'a pas de sens. |
+| D-020 | Le site est construit par la CI et publié avec chaque version ; le serveur ne construit jamais Flutter | Sur le serveur, télécharger Flutter prenait deux heures et chargeait la machine. |
+| D-021 | Chaque PR installe l'APK signé sur un Android 14, sans réseau, et y note une vente | Les essais sur ordinateur ne disent rien du vrai paquet Android. |

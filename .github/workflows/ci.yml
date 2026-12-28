@@ -114,3 +114,40 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: device-screens, path: shots, retention-days: 14 }
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with: { flutter-version: '${{ env.FLUTTER }}', cache: true }
+      - run: flutter pub get
+      - run: flutter build web --release --no-web-resources-cdn --no-wasm-dry-run
+        working-directory: apps/asakim
+      - run: tar -czf web.tar.gz -C apps/asakim/build/web .
+      - uses: actions/upload-artifact@v4
+        with: { name: asakim-web, path: web.tar.gz, retention-days: 14 }
+
+  # What the test version serves: the web app of this commit, and the APK to install.
+  publish:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/staging'
+    needs: [app, server, android, device, web]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: got }
+      - run: |
+          cp got/asakim-web/web.tar.gz "web-$GITHUB_SHA.tar.gz"
+          cp got/asakim-apk/app-release.apk asakim.apk
+          gh release view test >/dev/null 2>&1 || gh release create test --prerelease --target "$GITHUB_SHA" \
+            --title "Version de test" --notes "Le dernier APK de test d'Asakim, et le site de chaque version."
+          gh release upload test "web-$GITHUB_SHA.tar.gz" asakim.apk --clobber
+          gh release view test --json assets --jq '[.assets[] | select(.name | startswith("web-"))] | sort_by(.createdAt) | reverse | .[5:] | .[].name' \
+            | while read -r old; do gh release delete-asset test "$old" --yes; done
