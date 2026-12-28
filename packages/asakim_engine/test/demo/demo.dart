@@ -66,7 +66,7 @@ void main(List<String> args) {
       );
 
   for (var n = 56; n >= 0; n--) {
-    if (n % 4 == 0) {
+    if (n % 7 == 0) {
       log(
         n,
         Draft(
@@ -201,7 +201,7 @@ void main(List<String> args) {
       credit: true,
       contact: dede,
       due: ago(-4),
-      label: 'Pagne, 6 yards',
+      use: 'supply', label: 'Pagne, 6 yards',
       box: cash,
     ),
   );

@@ -98,6 +98,10 @@ class Books {
         if (b != null) _costed.add(b);
       }
     }
+    // An order that says what it costs already counts its material.
+    for (final s in _sheets.values) {
+      if (s.cost > 0 && s.rec.business != null) _costed.add(s.rec.business!);
+    }
     _moves.sort((a, b) {
       final x = Move(a);
       final y = Move(b);
@@ -333,7 +337,8 @@ class Books {
             for (final r in i.recipe) {
               value += _take(r.item, r.qty * l.qty / (i.batch <= 0 ? 1 : i.batch));
             }
-          } else {
+          } else if (m.amount == 0) {
+            // What was really paid for it, when it is said, takes the place of the usual cost.
             value = (i.cost * l.qty).round();
             f.absorbed += value;
           }

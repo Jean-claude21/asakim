@@ -65,6 +65,23 @@ void main() {
     expect(b.report(business: 'jus').gain, 0);
   });
 
+  test('what was paid to make takes the place of the usual cost, it is not added to it', () {
+    l
+      ..move('make', 'jus', '2026-12-01', {...line('bissap', 20, 0), 'amount': 5000, 'paid': 5000, 'box': 'cash'})
+      ..move('sell', 'jus', '2026-12-02', {...line('bissap', 20, 10000), 'amount': 10000, 'paid': 10000, 'box': 'cash'});
+    final r = l.books.report(business: 'jus');
+    expect((r.cost, r.gain), (5000, 5000));
+    expect(l.books.box('cash'), 65000);
+  });
+
+  test('cloth bought for orders that already say their cost is counted once', () {
+    l
+      ..add(Kind.sheet, 'dress', {'type': 'order', 'title': 'Robe', 'stage': 'done', 'closed': 'done', 'fields': {'amount': 20000, 'cost': 8000}}, business: 'sew')
+      ..move('buy', 'sew', '2026-12-01', {'amount': 8000, 'paid': 8000, 'box': 'cash', 'use': 'supply'})
+      ..move('sell', 'sew', '2026-12-05', {'amount': 20000, 'paid': 20000, 'box': 'cash', 'sheet': 'dress'});
+    expect(l.books.report(business: 'sew').gain, 12000);
+  });
+
   group('orders', () {
     setUp(() {
       l
