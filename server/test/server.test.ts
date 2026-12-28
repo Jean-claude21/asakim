@@ -285,3 +285,15 @@ test('guessing passwords is slowed down', async () => {
   for (let i = 0; i < 12; i++) last = (await call('/v1/account/sign-in', { email: 'cible@example.com', password: 'x' })).status;
   assert.equal(last, 429);
 });
+
+test('the web app is sent once per version', async () => {
+  const at = (version: string) => build({ db, mail: async () => {}, brain, admins: [], version, web: './src' }).app;
+  const first = await at('one').request('/main.ts');
+  const mark = first.headers.get('etag')!;
+  assert.equal(first.status, 200);
+  const again = await at('one').request('/main.ts', { headers: { 'if-none-match': mark } });
+  assert.equal(again.status, 304);
+  assert.equal((await again.text()).length, 0);
+  assert.equal((await at('two').request('/main.ts', { headers: { 'if-none-match': mark } })).status, 200);
+  assert.equal((await at('one').request('/nothing.js')).headers.get('etag'), null);
+});
