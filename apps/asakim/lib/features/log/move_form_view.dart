@@ -46,7 +46,7 @@ class MoveFormView extends StackedView<MoveFormViewModel> {
       sub: m.drafts.length > 1
           ? t.gestureOf(m.at + 1, m.drafts.length)
           : heard
-          ? t.checkThis
+          ? [if (m.alsoHeard.isNotEmpty) m.alsoHeard, t.checkThis].join(' · ')
           : (!m.asksBusiness ? m.ledger.business(d.business)?.name : null),
       actions: [
         if (!m.last) TextButton(onPressed: m.next, child: Text(t.skip)),

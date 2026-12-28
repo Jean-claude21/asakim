@@ -17,4 +17,18 @@ faire. Elle marche sans réseau, sans compte et sans IA ; l'IA ne fait que rempl
 | `docs` | Décisions, roadmap, personas, UX |
 | `specs` | Une spec par lot, avec ses critères |
 
+## Essayer
+
+- Dans le navigateur : https://asakim-staging.kete.digital
+- Sur Android : [asakim.apk](https://github.com/Jean-claude21/asakim/releases/download/test/asakim.apk), signé, sans magasin.
+
+C'est une version de test : ses données peuvent être effacées.
+
+<p>
+<img src="docs/captures/first-day.png" width="200" alt="Choisir ses activités">
+<img src="docs/captures/home.png" width="200" alt="L'accueil : ce que chaque activité rapporte">
+<img src="docs/captures/log.png" width="200" alt="Une phrase devient une fiche à vérifier">
+<img src="docs/captures/business.png" width="200" alt="Une activité et ses sections">
+</p>
+
 Commandes : voir [AGENTS.md](AGENTS.md).

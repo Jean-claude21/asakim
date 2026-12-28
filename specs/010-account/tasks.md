@@ -1,7 +1,7 @@
 # 010 · Tâches
 
-- [ ] Inscription, connexion, mot de passe oublié, conditions acceptées
-- [ ] Synchronisation hors ligne d’abord
-- [ ] Rôles : propriétaire, associé, vendeur
-- [ ] Essais de chaque critère
-- [ ] Captures regardées et corrigées
+- [x] Inscription, connexion, mot de passe oublié, conditions acceptées
+- [x] Synchronisation hors ligne d’abord
+- [x] Rôles : propriétaire, associé, vendeur
+- [x] Essais de chaque critère
+- [x] Captures regardées et corrigées

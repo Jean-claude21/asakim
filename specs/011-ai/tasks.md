@@ -1,6 +1,6 @@
 # 011 · Tâches
 
-- [ ] Phrase, voix, photo de reçu
-- [ ] Aide au premier jour, question sur ses chiffres
-- [ ] Essais de chaque critère
-- [ ] Captures regardées et corrigées
+- [x] Phrase, voix, photo de reçu
+- [x] Aide au premier jour, question sur ses chiffres
+- [x] Essais de chaque critère
+- [x] Captures regardées et corrigées

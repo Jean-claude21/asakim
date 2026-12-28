@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 /// White paper, one rare colour. Every pair used for text is at least 4.5:1.
 abstract final class Tone {
@@ -101,3 +102,15 @@ ThemeData asakimTheme() {
     dividerTheme: const DividerThemeData(color: Tone.hairline, thickness: 1, space: 1),
   );
 }
+
+/// The bars of the phone, in the colour of the page.
+const phoneBars = SystemUiOverlayStyle(
+  statusBarColor: Color(0x00FFFFFF),
+  statusBarIconBrightness: Brightness.dark,
+  statusBarBrightness: Brightness.light,
+  systemNavigationBarColor: Tone.paper,
+  systemNavigationBarIconBrightness: Brightness.dark,
+  systemNavigationBarDividerColor: Tone.paper,
+  systemNavigationBarContrastEnforced: false,
+  systemStatusBarContrastEnforced: false,
+);

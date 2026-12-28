@@ -61,6 +61,12 @@ class MoveFormViewModel extends LedgerModel {
         if (d.type != MoveType.make || b.has('making') || b.rec.id == d.business) b,
   ];
 
+  /// What a sentence gave and this form does not show yet.
+  String get alsoHeard => [
+    if (d.business == null && d.newItem != null) '${formatQty(d.newQty)} ${d.newItem}',
+    if (way == PayWay.all && (d.contact != null || d.newContact != null)) d.newContact ?? ledger.contact(d.contact)?.name,
+  ].nonNulls.join(' · ');
+
   List<Item> get items {
     if (d.business == null) return const [];
     final l = ledger.items(d.business!);
@@ -89,11 +95,14 @@ class MoveFormViewModel extends LedgerModel {
 
   void pickBusiness(String id) => set((d) {
     if (d.business == id) return;
+    // What was said before the business was known stays: it is only looked up in the business chosen.
+    final said = d.business == null ? d.newItem : null;
+    final known = said == null ? null : ledger.items(id).where((i) => plain(i.name) == plain(said)).firstOrNull;
     d
       ..business = id
-      ..lines = []
-      ..newItem = null;
-    if (!_typed) d.amount = 0;
+      ..lines = [if (known != null) Line(item: known.rec.id, qty: d.newQty, amount: d.amount)]
+      ..newItem = known == null ? said : null;
+    if (!_typed && said == null) d.amount = 0;
     if (!ledger.boxes(id).any((b) => b.rec.id == d.box)) d.box = _usualBox();
   });
 

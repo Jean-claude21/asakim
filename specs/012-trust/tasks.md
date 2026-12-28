@@ -1,8 +1,8 @@
 # 012 · Tâches
 
-- [ ] Pages légales en deux langues
-- [ ] Code de verrouillage
-- [ ] Espace d’administration à part, sans les chiffres des gens
-- [ ] Suppression du compte
-- [ ] Essais de chaque critère
-- [ ] Captures regardées et corrigées
+- [x] Pages légales en deux langues
+- [x] Code de verrouillage
+- [x] Espace d’administration à part, sans les chiffres des gens
+- [x] Suppression du compte
+- [x] Essais de chaque critère
+- [x] Captures regardées et corrigées

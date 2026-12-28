@@ -39,7 +39,10 @@ class SpeechService {
     if (here.isNotEmpty && here.every(_complete)) return Understood(drafts: here, text: sentence);
     if (smart) {
       try {
-        final u = _fromServer(await api.post('/v1/ai/read', {'text': sentence, 'context': _context(business)}), sentence);
+        final u = _fromServer(
+          await api.post('/v1/ai/read', {'text': sentence, 'context': _context(business)}),
+          sentence,
+        );
         if (!u.empty) return u;
       } on ApiError {
         // The path without AI takes over.
@@ -49,13 +52,20 @@ class SpeechService {
   }
 
   bool _complete(Draft d) =>
-      d.business != null &&
-      (d.type == MoveType.make || d.amount > 0) &&
-      (d.lines.isNotEmpty || d.newItem == null);
+      d.business != null && (d.type == MoveType.make || d.amount > 0) && (d.lines.isNotEmpty || d.newItem == null);
 
   /// Throws an [ApiError] when the server cannot be reached.
   Future<String> transcribe(List<int> audio, String mime) async {
-    final j = await api.post('/v1/ai/hear', {'audio': base64Encode(audio), 'mime': mime, 'lang': ledger.lang}, const Duration(seconds: 60));
+    final names = {
+      for (final c in ledger.contacts().take(30)) c.name,
+      for (final b in ledger.all) ...ledger.items(b.rec.id).take(10).map((i) => i.name),
+    };
+    final j = await api.post('/v1/ai/hear', {
+      'audio': base64Encode(audio),
+      'mime': mime,
+      'lang': ledger.lang,
+      'names': names.join(', '),
+    }, const Duration(seconds: 60));
     return (j['text'] as String? ?? '').trim();
   }
 
@@ -88,12 +98,8 @@ class SpeechService {
     return (trades: [for (final t in d.trades) t.key], modules: d.modules, names: const <String, String>{});
   }
 
-  Answer _answer(Query q) => Answer.from(
-    q,
-    ledger.booksOf(q.business),
-    ledger.today,
-    businesses: ledger.mine.map((b) => b.rec.id),
-  );
+  Answer _answer(Query q) =>
+      Answer.from(q, ledger.booksOf(q.business), ledger.today, businesses: ledger.mine.map((b) => b.rec.id));
 
   Understood _fromServer(Map<String, dynamic> j, String text) {
     final q = j['question'];

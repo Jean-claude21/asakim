@@ -1,8 +1,8 @@
 # 006 · Tâches
 
-- [ ] À faire aujourd’hui, gain par activité, argent, dettes
-- [ ] Détail du gain, stock, sections
-- [ ] Journal filtré, geste corrigé ou supprimé
-- [ ] Rappel par WhatsApp
-- [ ] Essais de chaque critère
-- [ ] Captures regardées et corrigées
+- [x] À faire aujourd’hui, gain par activité, argent, dettes
+- [x] Détail du gain, stock, sections
+- [x] Journal filtré, geste corrigé ou supprimé
+- [x] Rappel par WhatsApp
+- [x] Essais de chaque critère
+- [x] Captures regardées et corrigées
