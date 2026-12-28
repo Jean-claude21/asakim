@@ -35,10 +35,10 @@ class AnswerCard extends StatelessWidget {
         ? context.day(p.from)
         : p.from == Period.always.from
         ? t.sinceStart
-        : t.fromTo(context.day(p.from), context.day(p.to.compareTo(l.today) > 0 ? l.today : p.to));
+        : t.fromTo(context.date(p.from), context.date(p.to.compareTo(l.today) > 0 ? l.today : p.to));
     return Semantics(
       liveRegion: true,
-      child: ANotice(title: text, body: about == null ? when : '$about · $when'),
+      child: ANotice(calm: true, title: text, body: about == null ? when : '$about · $when'),
     );
   }
 }

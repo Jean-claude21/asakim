@@ -157,22 +157,26 @@ class ASums extends StatelessWidget {
 
 /// The only coloured block: something that deserves attention, with what to do about it.
 class ANotice extends StatelessWidget {
-  const ANotice({required this.title, this.body, this.actions = const [], super.key});
+  const ANotice({required this.title, this.body, this.actions = const [], this.calm = false, super.key});
 
   final String title;
   final String? body;
   final List<Widget> actions;
 
+  /// An answer, not a warning.
+  final bool calm;
+  Color get _ink => calm ? Tone.text : Tone.onNotice;
+
   @override
   Widget build(BuildContext context) => Container(
     margin: const EdgeInsets.symmetric(horizontal: Gap.side),
     padding: EdgeInsets.fromLTRB(16, 14, 16, actions.isEmpty ? 14 : 2),
-    decoration: BoxDecoration(color: Tone.notice, borderRadius: BorderRadius.circular(8)),
+    decoration: BoxDecoration(color: calm ? Tone.brandTint : Tone.notice, borderRadius: BorderRadius.circular(8)),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(title, style: Type.strong.copyWith(color: Tone.onNotice)),
-        if (body != null) Text(body!, style: Type.body.copyWith(color: Tone.onNotice)),
+        Text(title, style: Type.strong.copyWith(color: _ink)),
+        if (body != null) Text(body!, style: Type.body.copyWith(color: _ink)),
         if (actions.isNotEmpty) Wrap(spacing: 24, children: actions),
       ],
     ),

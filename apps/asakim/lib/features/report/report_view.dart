@@ -62,7 +62,7 @@ class ReportView extends StackedView<ReportViewModel> {
     final insights = m.current ? l.advisor.insights() : const <Insight>[];
     final label = switch (m.span) {
       Span.day => context.day(m.period.from),
-      Span.week => t.fromTo(context.day(m.period.from), context.day(m.period.to)),
+      Span.week => t.fromTo(context.date(m.period.from), context.date(m.period.to)),
       Span.month => '${context.month(m.period.from)} ${m.period.from.substring(0, 4)}',
     };
     return PageBack(
