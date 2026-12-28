@@ -38,6 +38,27 @@ void main() {
     expect(p.ledger.books.moves, hasLength(2), reason: 'an empty form writes nothing');
   });
 
+  testWidgets('what was said stays when the business is chosen after', (tester) async {
+    final p = Phone(tester);
+    await p.open();
+    await p.say('Je fais du jus et je couds des robes');
+    await p.tap('Continuer avec 2');
+    await p.tap('Ensuite');
+    await p.tap('Continuer');
+    await p.tap('Ouvrir mon carnet');
+    await p.say('J’ai vendu 3 gâteaux à Yawa pour 1500');
+    await p.shot('a6-heard');
+    p.sees('3 Gâteaux · Yawa');
+    await p.shot('a6-heard');
+    await p.tap('Jus');
+    await p.shot('a7-heard-kept');
+    await p.tap('Noter 1');
+    final sale = Move(p.ledger.books.moves.single);
+    expect(sale.amount, 1500);
+    expect(sale.lines.single.qty, 3);
+    expect(p.ledger.notebook.of(Kind.item).map((r) => r.data['name'].toString().toLowerCase()), contains('gâteaux'));
+  });
+
   testWidgets('a reminder opens WhatsApp, nothing leaves alone', (tester) async {
     final p = await shop(tester);
     await p.say('J’ai vendu 3 bissap à Yawa, elle paie demain');

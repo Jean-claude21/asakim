@@ -65,17 +65,23 @@ class _AsakimAppState extends State<AsakimApp> with WidgetsBindingObserver {
         navigatorKey: StackedService.navigatorKey,
         navigatorObservers: [_messages],
         onGenerateRoute: StackedRouter().onGenerateRoute,
-        builder: (context, child) => Stack(
-          children: [
-            // Behind the code, nothing can be read, not even by a screen reader.
-            ExcludeSemantics(excluding: _lock.closed, child: ExcludeFocus(excluding: _lock.closed, child: child!)),
-            if (_lock.closed)
-              Positioned.fill(
-                child: HeroControllerScope.none(
-                  child: Navigator(onGenerateRoute: (_) => MaterialPageRoute<void>(builder: (_) => const LockView())),
-                ),
+        builder: (context, child) => AnnotatedRegion(
+          value: phoneBars,
+          child: Stack(
+            children: [
+              // Behind the code, nothing can be read, not even by a screen reader.
+              ExcludeSemantics(
+                excluding: _lock.closed,
+                child: ExcludeFocus(excluding: _lock.closed, child: child!),
               ),
-          ],
+              if (_lock.closed)
+                Positioned.fill(
+                  child: HeroControllerScope.none(
+                    child: Navigator(onGenerateRoute: (_) => MaterialPageRoute<void>(builder: (_) => const LockView())),
+                  ),
+                ),
+            ],
+          ),
         ),
       ),
     );
