@@ -1,6 +1,6 @@
 # 003 · Tâches
 
-- [ ] Modules, types de fiche, étapes, champs, unités, catégories, métiers
-- [ ] Reconnaissance d’un métier dans une phrase, sans IA
-- [ ] Essais de chaque critère
-- [ ] Captures regardées et corrigées
+- [x] Modules, types de fiche, étapes, champs, unités, catégories, métiers
+- [x] Reconnaissance d’un métier dans une phrase, sans IA
+- [x] Essais de chaque critère
+- [x] Captures regardées et corrigées

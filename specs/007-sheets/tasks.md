@@ -1,7 +1,7 @@
 # 007 · Tâches
 
-- [ ] Un seul moteur de fiches pour commandes, livraisons, locations, visites, tâches, lieux
-- [ ] Étapes, échéance, avance, reste à payer
-- [ ] Pièces jointes, notes, historique
-- [ ] Essais de chaque critère
-- [ ] Captures regardées et corrigées
+- [x] Un seul moteur de fiches pour commandes, livraisons, locations, visites, tâches, lieux
+- [x] Étapes, échéance, avance, reste à payer
+- [x] Pièces jointes, notes, historique
+- [x] Essais de chaque critère
+- [x] Captures regardées et corrigées

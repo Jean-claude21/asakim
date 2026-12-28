@@ -1,6 +1,6 @@
 # 008 · Tâches
 
-- [ ] Modules, noms, champs, étapes, raccourcis
-- [ ] Sections créées par la personne
-- [ ] Essais de chaque critère
-- [ ] Captures regardées et corrigées
+- [x] Modules, noms, champs, étapes, raccourcis
+- [x] Sections créées par la personne
+- [x] Essais de chaque critère
+- [x] Captures regardées et corrigées
